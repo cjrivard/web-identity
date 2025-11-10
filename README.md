@@ -32,6 +32,23 @@ web-identity/
 
 ## Usage
 
+### Installation & Setup
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Build the theme**:
+   ```bash
+   npm run build        # One-time build
+   npm run watch        # Watch mode for development
+   npm run build:min    # Minified for production
+   ```
+
+3. **View component gallery**:
+   - Open `examples/index.html` in your browser
+   - See all components and styles
+
 ### Quick Start
 1. Link to compiled CSS in your project:
    ```html
@@ -44,6 +61,36 @@ web-identity/
 3. Copy `dist/identity.css` to your project
 4. Test in your project
 5. Commit changes to both repos
+
+### Customization Workflow
+1. **Edit variables**: Customize `src/scss/_variables.scss` (colors, fonts, spacing)
+2. **Add components**: Create styles in `src/scss/_components.scss`
+3. **Document decisions**: Add entry to `design-journal.md` explaining why
+4. **Create examples**: Add HTML examples to `src/components/`
+5. **Update gallery**: Add to `examples/index.html` for visual reference
+
+## Getting Started with Work-Journal
+
+To use this theme in the work-journal project:
+
+```html
+<!-- In your PHP/HTML files -->
+<link rel="stylesheet" href="../web-identity/dist/identity.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+```
+
+**Folder structure**:
+```
+@github/
+├── work-journal/
+│   └── web/
+│       ├── index.php       # Uses theme
+│       └── css/
+│           └── identity.css # Copied from ../web-identity/dist/
+└── web-identity/           # This repo
+    └── dist/
+        └── identity.css    # Source of truth
+```
 
 ## Design Principles
 
