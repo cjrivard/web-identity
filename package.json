@@ -1,0 +1,28 @@
+{
+  "name": "web-identity",
+  "version": "0.1.0",
+  "description": "Personal Bootstrap theme and component library",
+  "author": "Chris Rivard",
+  "license": "MIT",
+  "scripts": {
+    "build": "sass src/scss/identity.scss dist/identity.css",
+    "build:min": "sass src/scss/identity.scss dist/identity.min.css --style=compressed",
+    "watch": "sass --watch src/scss/identity.scss dist/identity.css",
+    "dev": "npm run watch"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0",
+    "bootstrap": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cjrivard/web-identity.git"
+  },
+  "keywords": [
+    "bootstrap",
+    "theme",
+    "design-system",
+    "css",
+    "scss"
+  ]
+}
