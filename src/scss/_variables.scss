@@ -1,13 +1,21 @@
 // Custom Bootstrap Variable Overrides
 // Customize Bootstrap's default variables here
 
-// Color System
-// Define your brand colors here
-// $primary:       #0066cc;  // Example: Replace with your blue
-// $secondary:     #6c757d;  // Example: Keep Bootstrap gray or customize
+// ----------------------------------------------------------------------------
+// COLOR PALETTE - Inspired by Monkey King shirt & favorite jacket
+// ----------------------------------------------------------------------------
+// Primary: Teal/Cyan - technical, modern, energetic
+$primary:       #06b6d4;  // Brighter cyan/teal for better readability
+
+// Secondary: Blue-grey (slate) - professional, sophisticated  
+$secondary:     #78716c;  // Warmer grey (stone) - less blue, more neutral
+
+// Accent: Warm brown - grounded, distinctive
+$warning:       #78350f;  // Darker warm brown for better contrast with teal
+
+// Keep Bootstrap defaults for success/danger (or customize later)
 // $success:       #28a745;
-// $info:          #17a2b8;
-// $warning:       #ffc107;
+// $info:          #0891b2;  // Could use primary teal
 // $danger:        #dc3545;
 // $light:         #f8f9fa;
 // $dark:          #343a40;
