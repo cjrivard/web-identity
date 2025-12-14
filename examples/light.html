@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Identity Color Demo – Light Mode</title>
+  <link rel="stylesheet" href="../dist/identity.css">
+  <style>
+    body { background: #f8f5f2; color: #222; font-family: system-ui, sans-serif; }
+    .swatch { display: flex; align-items: center; margin-bottom: 1rem; }
+    .color-box { width: 3rem; height: 3rem; border-radius: 0.5rem; margin-right: 1rem; border: 1px solid #e0e0e0; }
+    .primary { background: #007acc; }
+    .secondary { background: #2d2d2d; }
+    .accent { background: #78350f; }
+    .background { background: #f8f5f2; border: 1px solid #ccc; }
+    .surface { background: #fff; border: 1px solid #e0e0e0; }
+    .muted { background: #666; }
+    .border { background: #e0e0e0; }
+    .swatch-label { min-width: 7rem; font-weight: bold; }
+    .demo-card { background: #fff; border: 1px solid #e0e0e0; border-radius: 0.5rem; padding: 1rem; margin-bottom: 1rem; }
+    .demo-header { background: #007acc; color: #fff; padding: 1rem; border-radius: 0.5rem 0.5rem 0 0; }
+    .demo-footer { background: #f4f4f4; color: #222; padding: 0.5rem; border-radius: 0 0 0.5rem 0.5rem; }
+    a { color: #007acc; }
+    .accent-text { color: #78350f; }
+  </style>
+</head>
+<body>
+  <h1>Web Identity Color Demo – Light Mode</h1>
+  <div class="swatch"><div class="color-box primary"></div><span class="swatch-label">Primary</span> #007acc</div>
+  <div class="swatch"><div class="color-box secondary"></div><span class="swatch-label">Secondary</span> #2d2d2d</div>
+  <div class="swatch"><div class="color-box accent"></div><span class="swatch-label">Accent</span> #78350f</div>
+  <div class="swatch"><div class="color-box background"></div><span class="swatch-label">Background</span> #f8f5f2</div>
+  <div class="swatch"><div class="color-box surface"></div><span class="swatch-label">Surface</span> #fff</div>
+  <div class="swatch"><div class="color-box muted"></div><span class="swatch-label">Muted Text</span> #666</div>
+  <div class="swatch"><div class="color-box border"></div><span class="swatch-label">Border</span> #e0e0e0</div>
+  <hr>
+  <div class="demo-card">
+    <div class="demo-header">Header (Primary)</div>
+    <div style="padding:1rem;">
+      <p>This is a card surface. <span class="accent-text">Accent text</span> and <a href="#">primary link</a> example.</p>
+    </div>
+    <div class="demo-footer">Footer (Surface)</div>
+  </div>
+</body>
+</html>

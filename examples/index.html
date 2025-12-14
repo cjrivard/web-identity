@@ -5,27 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web Identity - Component Gallery</title>
     <link rel="stylesheet" href="../dist/identity.css">
+        <style>
+            h1, h2, h3, h4 {
+                font-variant: small-caps;
+            }
+        </style>
 </head>
-<body>
-    <div class="container my-5">
-        <header class="mb-5">
-            <h1>Web Identity Component Gallery</h1>
-            <p class="lead">Visual showcase of components and patterns used across projects.</p>
+<body class="bg-ms-dark-grey" style="color: #d4d4d4;">
+    <div class="container-fluid px-0" style="min-height: 100vh;">
+                <!-- Bootstrap 5.3 Simple Header Example -->
+                <header class="p-3 mb-4 border-bottom" style="background: linear-gradient(180deg, #78350f 0%, #2d2d2d 100%); border-radius: 0 0 1rem 1rem;">
+                    <div class="container-fluid">
+                        <div class="d-flex flex-wrap align-items-center justify-content-between">
+                            <a href="#" class="d-flex align-items-center mb-2 mb-lg-0 text-decoration-none">
+                                <span class="fs-3 fw-bold" style="color: #06b6d4;">Web Identity</span>
+                            </a>
+                            <ul class="nav col-12 col-lg-auto mb-2 justify-content-center mb-md-0">
+                                <li><a href="#" class="nav-link px-2" style="color: #3794ff;">Home</a></li>
+                                <li><a href="#" class="nav-link px-2" style="color: #3794ff;">Features</a></li>
+                                <li><a href="#" class="nav-link px-2" style="color: #3794ff;">About</a></li>
+                                <li><a href="#" class="nav-link px-2" style="color: #3794ff;">Help</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </header>
+        <div class="row gx-0" style="min-height: 80vh;">
+            <main id="main-content" class="col-md-8 px-4 pt-4" style="min-width: 0;">
+        <header class="mb-5 py-5" style="background: linear-gradient(180deg, #78350f 0%, #2d2d2d 100%); border-radius: 1rem;">
+            <h1 style="color: #06b6d4;">Web Identity Component Gallery</h1>
+            <p class="lead" style="color: #06b6d4;">Visual showcase of components and patterns used across projects.</p>
         </header>
 
         <section class="mb-5">
-            <h2>Typography</h2>
-            <h1>Heading 1</h1>
-            <h2>Heading 2</h2>
-            <h3>Heading 3</h3>
-            <h4>Heading 4</h4>
-            <p>Body text: Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-            <p class="lead">Lead text: Larger, emphasized paragraph text.</p>
+            <h2 style="color: #a8a29e; border-bottom: 2px solid #78350f; padding-bottom: 0.25em;">Typography</h2>
+            <hr style="border-top: 2px solid #d4d4d4; margin: 0.5rem 0 1.5rem 0;">
+            <h1 style="color: #a8a29e; font-variant: small-caps;">Heading 1</h1>
+            <h2 style="color: #a8a29e; font-variant: small-caps;">Heading 2</h2>
+            <h3 style="color: #b0b0b0; font-variant: small-caps;">Heading 3</h3>
+            <h4 style="color: #b0b0b0; font-variant: small-caps;">Heading 4</h4>
+            <p>Body text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. <a href="#" style="color: #3794ff;">This is a link</a>.</p>
+            <p class="lead" style="color: #d4d4d4;">Lead text: Larger, emphasized paragraph text.</p>
             <p><code>Inline code example</code></p>
         </section>
 
         <section class="mb-5">
-            <h2>Colors - Our Palette</h2>
+            <h2 style="color: #a8a29e; border-bottom: 2px solid #78350f; padding-bottom: 0.25em;">Colors - Our Palette</h2>
             <p class="text-muted mb-3">Inspired by Monkey King shirt + favorite jacket</p>
             <div class="row g-3">
                 <div class="col-md-4">
@@ -81,11 +105,18 @@
                         <p class="mb-0 small text-white">Text on grey</p>
                     </div>
                 </div>
+                <div class="col-md-3">
+                    <div class="bg-ms-dark-grey p-3 rounded">
+                        <h6 class="mb-1 text-white">MS Dark Grey</h6>
+                        <code class="small text-white">#2d2d2d</code>
+                        <p class="mb-0 small text-white">Inspired by MS dark mode</p>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section class="mb-5">
-            <h2>✓ Approved Background + Text Combinations</h2>
+            <h2 style="color: #a8a29e; border-bottom: 2px solid #78350f; padding-bottom: 0.25em;">✓ Approved Background + Text Combinations</h2>
             <p class="text-muted mb-3">These combinations have been tested and approved</p>
             
             <div class="row g-3">
@@ -100,12 +131,68 @@
                     </div>
                 </div>
 
+                <!-- MS Dark Grey Background -->
+                <div class="col-md-6">
+                    <div class="p-4 rounded bg-ms-dark-grey">
+                        <h5 class="mb-3 fw-bold" style="color: #06b6d4;">MS Dark Grey</h5>
+                        <p class="mb-2 fw-bold" style="color: #06b6d4;">✓ Teal (bold)</p>
+                        <p class="mb-2 fw-normal" style="color: #06b6d4;">✓ Teal (regular)</p>
+                        <p class="mb-2 fw-bold" style="color: #3794ff;">✓ MS Link Blue (bold)</p>
+                        <p class="mb-2 fw-normal" style="color: #3794ff;">✓ MS Link Blue (regular)</p>
+                        <p class="mb-2 fw-bold" style="color: #d4d4d4;">✓ Very Light Grey (bold)</p>
+                        <hr style="border-top: 2px solid #78350f; margin: 0.5rem 0;">
+                        <p class="mb-2 fw-normal" style="color: #d4d4d4;">✓ Very Light Grey (regular)</p>
+                        <p class="mb-2 fw-bold" style="color: #78350f;">✓ Accent Brown (bold)</p>
+                        <p class="mb-0 fw-normal" style="color: #78350f;">✓ Accent Brown (regular)</p>
+                    </div>
+                </div>
+
+                <!-- Brown to MS Dark Grey Gradient -->
+                <div class="col-md-6">
+                    <div class="p-4 rounded" style="background: linear-gradient(135deg, #78350f 0%, #2d2d2d 100%);">
+                        <h5 class="mb-3 fw-bold" style="color: #06b6d4;">Brown → MS Dark Grey</h5>
+                        <p class="mb-2 fw-bold" style="color: #06b6d4;">✓ Teal (bold)</p>
+                        <p class="mb-2 fw-bold" style="color: #3794ff;">✓ MS Link Blue (bold)</p>
+                        <p class="mb-2 fw-bold" style="color: #d4d4d4;">✓ Very Light Grey (bold)</p>
+                        <hr style="border-top: 2px solid #78350f; margin: 0.5rem 0;">
+                        <p class="mb-2 fw-bold text-black">✓ Black (bold)</p>
+                        <p class="mb-0 fw-bold" style="color: #000">✓ Black (fallback)</p>
+                    </div>
+                </div>
+
+                <!-- MS Dark Grey to Medium Grey Gradient -->
+                <div class="col-md-6">
+                    <div class="p-4 rounded" style="background: linear-gradient(135deg, #2d2d2d 0%, #a8a29e 100%);">
+                        <h5 class="mb-3 fw-bold" style="color: #06b6d4;">MS Dark Grey → Medium Grey</h5>
+                        <p class="mb-2 fw-bold" style="color: #06b6d4;">✓ Teal (bold)</p>
+                        <p class="mb-2 fw-bold" style="color: #3794ff;">✓ MS Link Blue (bold)</p>
+                        <p class="mb-2 fw-bold" style="color: #d4d4d4;">✓ Very Light Grey (bold)</p>
+                        <hr style="border-top: 2px solid #78350f; margin: 0.5rem 0;">
+                        <p class="mb-2 fw-bold text-black">✓ Black (bold)</p>
+                        <p class="mb-0 fw-bold" style="color: #000">✓ Black (fallback)</p>
+                    </div>
+                </div>
+
+                <!-- MS Dark Grey to White Gradient -->
+                <div class="col-md-6">
+                    <div class="p-4 rounded" style="background: linear-gradient(135deg, #2d2d2d 0%, #fff 100%);">
+                        <h5 class="mb-3 fw-bold" style="color: #06b6d4;">MS Dark Grey → White</h5>
+                        <p class="mb-2 fw-bold" style="color: #06b6d4;">✓ Teal (bold)</p>
+                        <p class="mb-2 fw-bold" style="color: #3794ff;">✓ MS Link Blue (bold)</p>
+                        <p class="mb-2 fw-bold" style="color: #d4d4d4;">✓ Very Light Grey (bold)</p>
+                        <hr style="border-top: 2px solid #78350f; margin: 0.5rem 0;">
+                        <p class="mb-2 fw-bold text-black">✓ Black (bold)</p>
+                        <p class="mb-0 fw-bold" style="color: #000">✓ Black (fallback)</p>
+                    </div>
+                </div>
+
                 <!-- Solid Brown -->
                 <div class="col-md-6">
                     <div class="p-4 rounded" style="background: #78350f;">
                         <h5 class="mb-3 fw-bold text-white">Solid Brown</h5>
-                        <p class="mb-2 fw-bold text-white">✓ White (bold)</p>
-                        <p class="mb-2 fw-normal text-white">✓ White (regular)</p>
+                            <p class="mb-2 fw-bold" style="color: #d4d4d4;">✓ Very Light Grey (bold)</p>
+                            <hr style="border-top: 2px solid #78350f; margin: 0.5rem 0;">
+                            <p class="mb-2 fw-normal" style="color: #d4d4d4;">✓ Very Light Grey (regular)</p>
                         <p class="mb-2 fw-bold" style="color: #06b6d4;">✓ Teal (bold)</p>
                         <p class="mb-2 fw-normal" style="color: #06b6d4;">✓ Teal (regular)</p>
                         <p class="mb-2 fw-bold" style="color: #d6d3d1;">✓ Light Grey (bold)</p>
@@ -143,7 +230,7 @@
         </section>
 
         <section class="mb-5">
-            <h2>Buttons</h2>
+            <h2 style="color: #a8a29e; border-bottom: 2px solid #78350f; padding-bottom: 0.25em;">Buttons</h2>
             <button class="btn btn-primary">Primary</button>
             <button class="btn btn-secondary">Secondary</button>
             <button class="btn btn-success">Success</button>
@@ -151,94 +238,64 @@
         </section>
 
         <section class="mb-5">
-            <h2>Form Inputs - Our Identity</h2>
-            <p class="text-muted mb-4">Floating labels with icons - clean, consistent, space-efficient.</p>
-            
+            <h2 style="color: #a8a29e;">Form Inputs - Our Identity</h2>
+            <hr style="border-top: 2px solid #d4d4d4; margin: 0.5rem 0 1.5rem 0;">
+            <p class="mb-4" style="color: #b0b0b0;">Floating labels with icons - clean, consistent, space-efficient.</p>
             <div class="row g-4">
-                <!-- Text Input with Icon -->
                 <div class="col-md-6">
-                    <h5>Text Input</h5>
+                    <h5 style="color: #a8a29e;">Text Input</h5>
                     <div class="input-group mb-3">
                         <span class="input-group-text">📝</span>
                         <div class="form-floating">
-                            <input type="text" class="form-control" id="floating-icon-input" placeholder="Task Title">
-                            <label for="floating-icon-input">Task Title</label>
+                            <input type="text" class="form-control" id="floating-icon-input" placeholder="Task Title" style="background: #232323; color: #d4d4d4; border: 2px solid #78350f;">
+                            <label for="floating-icon-input" style="color: #a8a29e;">Task Title</label>
                         </div>
                     </div>
-                    <div class="form-text">Standard text input with floating label and icon.</div>
+                    <div class="form-text" style="color: #b0b0b0;">Standard text input with floating label and icon.</div>
                 </div>
-
-                <!-- Select Dropdown with Icon -->
                 <div class="col-md-6">
-                    <h5>Select Dropdown</h5>
+                    <h5 style="color: #a8a29e;">Select Dropdown</h5>
                     <div class="input-group mb-3">
                         <span class="input-group-text">🏷️</span>
                         <div class="form-floating">
-                            <select class="form-select" id="floatingSelect" aria-label="Floating label select">
+                            <select class="form-select" id="floatingSelect" aria-label="Floating label select" style="background: #232323; color: #d4d4d4; border: 2px solid #78350f;">
                                 <option selected>Choose category...</option>
                                 <option value="1">Development</option>
                                 <option value="2">Meeting</option>
                                 <option value="3">Documentation</option>
                             </select>
-                            <label for="floatingSelect">Activity Category</label>
+                            <label for="floatingSelect" style="color: #a8a29e;">Activity Category</label>
                         </div>
                     </div>
-                    <div class="form-text">Dropdown with same visual pattern.</div>
+                    <div class="form-text" style="color: #b0b0b0;">Dropdown with same visual pattern.</div>
                 </div>
-
-                <!-- Textarea with Icon -->
                 <div class="col-12">
-                    <h5>Text Area</h5>
+                    <h5 style="color: #a8a29e;">Text Area</h5>
                     <div class="input-group mb-3">
                         <span class="input-group-text">📋</span>
                         <div class="form-floating">
-                            <textarea class="form-control" placeholder="Task description" id="floatingTextareaIcon" style="height: 100px"></textarea>
-                            <label for="floatingTextareaIcon">Task Description</label>
+                            <textarea class="form-control" placeholder="Task description" id="floatingTextareaIcon" style="height: 100px; background: #232323; color: #d4d4d4; border: 2px solid #78350f;"></textarea>
+                            <label for="floatingTextareaIcon" style="color: #a8a29e;">Task Description</label>
                         </div>
                     </div>
-                    <div class="form-text">Larger text input with consistent styling.</div>
-                </div>
-
-                <!-- Validation States -->
-                <div class="col-md-6">
-                    <h5>Valid State</h5>
-                    <div class="input-group mb-3">
-                        <span class="input-group-text">📝</span>
-                        <div class="form-floating">
-                            <input type="text" class="form-control is-valid" id="valid-input" placeholder="Task Title" value="Great task title">
-                            <label for="valid-input">Task Title</label>
-                        </div>
-                    </div>
-                    <div class="valid-feedback d-block">Looks good!</div>
-                </div>
-
-                <div class="col-md-6">
-                    <h5>Invalid State</h5>
-                    <div class="input-group mb-3">
-                        <span class="input-group-text">📝</span>
-                        <div class="form-floating">
-                            <input type="text" class="form-control is-invalid" id="invalid-input" placeholder="Task Title" value="">
-                            <label for="invalid-input">Task Title</label>
-                        </div>
-                    </div>
-                    <div class="invalid-feedback d-block">Please enter a task title.</div>
+                    <div class="form-text" style="color: #b0b0b0;">Larger text input with consistent styling.</div>
                 </div>
             </div>
-
-            <div class="alert alert-success mt-4">
+            <div class="alert alert-success mt-4" style="background: #232323; color: #d4d4d4; border: 2px solid #78350f;">
                 <strong>✓ Design Decision Made!</strong> Floating labels with icons for all form fields.
                 Next step: Document this in <code>design-journal.md</code> and start using it in work-journal.
             </div>
         </section>
 
         <section class="mb-5">
-            <h2>Cards</h2>
+            <h2 style="color: #a8a29e;">Cards</h2>
+            <hr style="border-top: 2px solid #d4d4d4; margin: 0.5rem 0 1.5rem 0;">
             <div class="row">
-                <div class="col-md-4">
-                    <div class="card">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card" style="background: #232323; border: 2px solid #78350f; border-radius: 1rem;">
                         <div class="card-body">
-                            <h5 class="card-title">Card Title</h5>
-                            <p class="card-text">Card content goes here.</p>
+                            <h5 class="card-title" style="color: #a8a29e;">Card Title</h5>
+                            <p class="card-text" style="color: #d4d4d4;">Card content goes here. <a href="#" style="color: #3794ff;">Card link</a></p>
                             <a href="#" class="btn btn-primary">Action</a>
                         </div>
                     </div>
@@ -246,11 +303,23 @@
             </div>
         </section>
 
-        <footer class="mt-5 pt-5 border-top text-muted">
+            </main>
+            <aside id="sidebar" class="col-md-4 px-0" style="background: linear-gradient(90deg, #2d2d2d 0%, #d6d3d1 100%); min-height: 100%; border-radius: 0 0 1rem 0;">
+                <div style="padding: 2rem 1.5rem;">
+                    <h2 style="color: #06b6d4;">Sidebar</h2>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="#" style="color: #3794ff; text-decoration: none;">Quick Link 1</a></li>
+                        <li><a href="#" style="color: #3794ff; text-decoration: none;">Quick Link 2</a></li>
+                        <li><a href="#" style="color: #3794ff; text-decoration: none;">Quick Link 3</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+        <footer class="mt-5 pt-5 text-muted" style="background: linear-gradient(180deg, #2d2d2d 0%, #a8a29e 100%); border-radius: 0 0 1rem 1rem;">
             <p>Web Identity v0.1.0 | Last updated: November 9, 2025</p>
         </footer>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

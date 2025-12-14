@@ -11854,5 +11854,8 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
+.bg-ms-dark-grey {
+  background-color: #2d2d2d !important;
+}
 
 /*# sourceMappingURL=identity.css.map */

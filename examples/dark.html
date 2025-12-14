@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+      </div>
+      <!DOCTYPE html>
+      <html lang="en">
+      <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Web Identity Color Demo – Dark Mode</title>
+        <link rel="stylesheet" href="../dist/identity.css">
+        <style>
+          body { background: #181818; color: #eaeaea; font-family: system-ui, sans-serif; }
+          .swatch { display: flex; align-items: center; margin-bottom: 1rem; }
+          .color-box { width: 3rem; height: 3rem; border-radius: 0.5rem; margin-right: 1rem; border: 1px solid #333; }
+          .primary { background: #007acc; }
+          .secondary { background: #1e1e1e; }
+          .accent { background: #78350f; }
+          .background { background: #181818; border: 1px solid #444; }
+          .surface { background: #232323; border: 1px solid #333; }
+          .muted { background: #a0a0a0; }
+          .border { background: #333; }
+          .swatch-label { min-width: 7rem; font-weight: bold; }
+          .demo-card { background: #232323; border: 1px solid #333; border-radius: 0.5rem; padding: 1rem; margin-bottom: 1rem; }
+          .demo-footer { background: #1e1e1e; color: #eaeaea; padding: 0.5rem; border-radius: 0 0 0.5rem 0.5rem; }
+          a { color: #66cfff; }
+          .accent-text { color: #e0b07a; }
+          pre, code { font-family: 'Fira Mono', 'Consolas', 'Menlo', 'Monaco', 'Liberation Mono', 'monospace'; }
+        </style>
+      </head>
+      <body>
+        <h1>Web Identity Color Demo – Dark Mode</h1>
+        <div class="swatch"><div class="color-box primary"></div><span class="swatch-label">Primary</span> #007acc</div>
+        <div class="swatch"><div class="color-box secondary"></div><span class="swatch-label">Secondary</span> #1e1e1e</div>
+        <div class="swatch"><div class="color-box accent"></div><span class="swatch-label">Accent</span> #78350f</div>
+        <div class="swatch"><div class="color-box background"></div><span class="swatch-label">Background</span> #181818</div>
+        <div class="swatch"><div class="color-box surface"></div><span class="swatch-label">Surface</span> #232323</div>
+        <div class="swatch"><div class="color-box muted"></div><span class="swatch-label">Muted Text</span> #a0a0a0</div>
+        <div class="swatch"><div class="color-box border"></div><span class="swatch-label">Border</span> #333</div>
+        <hr>
+        <nav style="background:#232323; color:#eaeaea; padding:0.75rem 1.5rem; border-radius:0.5rem; margin-bottom:1.5rem; display:flex; align-items:center; gap:2rem;">
+          <span style="font-weight:bold; color:#66cfff;">Web Identity</span>
+          <a href="#" style="color:#66cfff; text-decoration:none;">Home</a>
+          <a href="#" style="color:#e0b07a; text-decoration:none;">Docs</a>
+          <a href="#" style="color:#eaeaea; text-decoration:none;">About</a>
+        </nav>
+        <div class="demo-card">
+          <div style="background:#78350f; padding:1rem; border-radius:0.5rem 0.5rem 0 0; display:flex; flex-direction:column; gap:0.5rem;">
+            <span style="color:#ffe066; font-size:1.3rem; font-variant: small-caps; font-weight: normal;">Header (Accent bg, Yellow text)</span>
+            <span style="color:#f8f5f2; font-size:1.1rem; font-weight:normal;">Subhead (Accent bg, Cream text)</span>
+          </div>
+          <div style="background:#232323; padding:1rem; border-radius:0 0 0.5rem 0.5rem;">
+            <h2 style="color:#78350f; font-variant: small-caps; font-weight: 700;">Header (Dark bg, Accent text)</h2>
+            <h3 style="color:#f8f5f2; font-variant: small-caps; font-weight: bold;">Subhead (Dark bg, Cream text)</h3>
+            <p>This is a card surface. <span class="accent-text">Accent text</span> and <a href="#">primary link</a> example.</p>
+            <button style="background:#007acc; color:#fff; border:none; border-radius:0.3rem; padding:0.5rem 1.2rem; margin-right:0.5rem;">Primary Button</button>
+            <button style="background:#232323; color:#eaeaea; border:1px solid #333; border-radius:0.3rem; padding:0.5rem 1.2rem;">Secondary Button</button>
+            <button style="background:#78350f; color:#fff; border:none; border-radius:0.3rem; padding:0.5rem 1.2rem; margin-left:0.5rem;">Accent Button</button>
+            <div style="margin-top:1.5rem;">
+              <label for="demo-input" style="display:block; color:#a0a0a0; margin-bottom:0.3rem;">Input Example</label>
+              <input id="demo-input" type="text" placeholder="Type here..." style="background:#181818; color:#eaeaea; border:1px solid #333; border-radius:0.3rem; padding:0.5rem 1rem; width:100%; max-width:300px;">
+            </div>
+            <div style="margin-top:1.5rem;">
+              <pre style="background:#181818; color:#39ff14; border:1px solid #333; border-radius:0.3rem; padding:1rem;">// Matrix-style code block
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Identity Color Demo – Dark Mode</title>
+            </div>
+            <div style="margin-top:1.5rem; background:#232323; border-left:4px solid #ffe066; color:inherit; padding:1rem; border-radius:0.3rem; display:flex; align-items:center;">
+              <span style="color:#ffe066; margin-right:0.5em;">Info:</span> <span>This is an alert/info box using yellow.</span>
+            </div>
+            <div style="margin-top:1rem; background:#232323; border-left:4px solid #c2a14d; color:inherit; padding:1rem; border-radius:0.3rem; display:flex; align-items:center;">
+              <strong style="color:#c2a14d; margin-right:0.5em;">Info:</strong> <span>This is an alert/info box using ochre.</span>
+            </div>
+          </div>
+          <div class="demo-footer" style="color:#78350f;">Footer (Surface, Accent text)</div>
+          <div class="demo-footer" style="color:#c2a14d;">Footer (Surface, Ochre text)</div>
+        </div>
+      </body>
+      </html>
+  <link rel="stylesheet" href="../dist/identity.css">
+  <style>
+    body { background: #181818; color: #eaeaea; font-family: system-ui, sans-serif; }
+    .swatch { display: flex; align-items: center; margin-bottom: 1rem; }
+    .color-box { width: 3rem; height: 3rem; border-radius: 0.5rem; margin-right: 1rem; border: 1px solid #333; }
+    .primary { background: #007acc; }
+    .secondary { background: #1e1e1e; }
+    .accent { background: #78350f; }
+    .background { background: #181818; border: 1px solid #444; }
+    .surface { background: #232323; border: 1px solid #333; }
+    .muted { background: #a0a0a0; }
+    .border { background: #333; }
+    .swatch-label { min-width: 7rem; font-weight: bold; }
+    .demo-card { background: #232323; border: 1px solid #333; border-radius: 0.5rem; padding: 1rem; margin-bottom: 1rem; }
+    .demo-header { background: #007acc; color: #fff; padding: 1rem; border-radius: 0.5rem 0.5rem 0 0; }
+    .demo-footer { background: #1e1e1e; color: #eaeaea; padding: 0.5rem; border-radius: 0 0 0.5rem 0.5rem; }
+    a { color: #66cfff; }
+    .accent-text { color: #e0b07a; }
+  </style>
+  <hr>
+  <nav style="background:#232323; color:#eaeaea; padding:0.75rem 1.5rem; border-radius:0.5rem; margin-bottom:1.5rem; display:flex; align-items:center; gap:2rem;">
+    <span style="font-weight:bold; color:#66cfff;">Web Identity</span>
+    <a href="#" style="color:#66cfff; text-decoration:none;">Home</a>
+    <a href="#" style="color:#e0b07a; text-decoration:none;">Docs</a>
+    <a href="#" style="color:#eaeaea; text-decoration:none;">About</a>
+  </nav>
+
+  <div class="demo-card">
+    <div class="demo-header">Header (Primary)</div>
+    <div style="padding:1rem;">
+      <p>This is a card surface. <span class="accent-text">Accent text</span> and <a href="#">primary link</a> example.</p>
+      <button style="background:#007acc; color:#fff; border:none; border-radius:0.3rem; padding:0.5rem 1.2rem; margin-right:0.5rem;">Primary Button</button>
+      <button style="background:#232323; color:#eaeaea; border:1px solid #333; border-radius:0.3rem; padding:0.5rem 1.2rem;">Secondary Button</button>
+      <button style="background:#78350f; color:#fff; border:none; border-radius:0.3rem; padding:0.5rem 1.2rem; margin-left:0.5rem;">Accent Button</button>
+      <div style="margin-top:1.5rem;">
+        <label for="demo-input" style="display:block; color:#a0a0a0; margin-bottom:0.3rem;">Input Example</label>
+        <input id="demo-input" type="text" placeholder="Type here..." style="background:#181818; color:#eaeaea; border:1px solid #333; border-radius:0.3rem; padding:0.5rem 1rem; width:100%; max-width:300px;">
+      </div>
+      <div style="margin-top:1.5rem;">
+        <pre style="background:#181818; color:#66cfff; border:1px solid #333; border-radius:0.3rem; padding:1rem; font-family:monospace;">// Code block example
+  <hr>
+  <div class="demo-card">
+    <div class="demo-header">Header (Primary)</div>
+      </div>
+      <div style="margin-top:1.5rem; background:#232323; border-left:4px solid #007acc; color:#eaeaea; padding:1rem; border-radius:0.3rem;">
+        <strong style="color:#66cfff;">Info:</strong> This is an alert/info box using primary blue.
+      </div>
+    </div>
+    <div class="demo-footer">Footer (Surface)</div>
+  </div>
+
+</body>
+</html>
+    <div style="padding:1rem;">
+      <p>This is a card surface. <span class="accent-text">Accent text</span> and <a href="#">primary link</a> example.</p>
+    </div>
+    <div class="demo-footer">Footer (Surface)</div>
+  </div>
+</body>
+</html>

@@ -24,3 +24,8 @@
 // ADD CUSTOM COMPONENTS AS YOU BUILD THEM
 // Document each in design-journal.md with rationale
 // ----------------------------------------------------------------------------
+
+// Utility: MS dark grey background for demo swatch
+.bg-ms-dark-grey {
+	background-color: $ms-dark-grey !important;
+}

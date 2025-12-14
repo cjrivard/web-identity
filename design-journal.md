@@ -1,25 +1,49 @@
-# Web Identity Design Journal
 
-A narrative record of design decisions, component choices, and visual identity evolution for my web projects.
+# Web Identity Design Journal (2025 Redesign)
 
-## Purpose
+This journal records the "why" behind every design decision, with a focus on clarity, maintainability, and extensibility for multiple sites. All major changes and rationale are documented here.
 
-This document captures the **why** behind design decisions, not just the **what**. As I build components and refine the visual identity, I'll document:
-- What Bootstrap components I chose
-- Why I chose them over alternatives
-- How I customized them
-- What problems they solve
-- Lessons learned from using them
+## Documentation Format
 
-## Format
+Each entry should include:
+- **Date**
+- **Context**
+- **Decision**
+- **Rationale**
+- **Implementation**
+- **Outcome**
 
-Each entry follows the pattern:
-- **Date**: When the decision was made
-- **Context**: What I was building / problem I was solving
-- **Decision**: What component or pattern I chose
-- **Rationale**: Why this choice
-- **Implementation**: How I customized it
-- **Outcome**: How it worked in practice
+---
+
+## 2025-12-13: System Redesign & Roadmap
+
+**Context:** Previous design system felt unclear and hard to extend. Faded transitions and gradients were difficult to implement and maintain. Need a fresh, simple, and extensible foundation for multiple sites.
+
+**Decision:** Restart the design system with a new plan:
+
+### 1. Color Scheme (Light & Dark)
+- Define clear, solid color tokens for both light and dark modes
+- Avoid complex gradients or faded transitions for now
+- Prioritize contrast and accessibility
+
+### 2. Layout Patterns
+- Provide reusable layout samples: header/content/footer, sidebar, card grid, forms, hero section
+- All layouts should be easy to extend and document
+
+### 3. Documentation & Process
+- Every major decision is documented here
+- Rationale and implementation details are required for each entry
+
+### 4. Roadmap & Timeboxing
+- Phase 1: Foundation (1-2 days): Color tokens, base styles, core layouts
+- Phase 2: Layouts (1-2 days): Implement and document layout patterns
+- Phase 3: Documentation & Review (0.5-1 day): Ensure all decisions are recorded and reviewed
+- Phase 4: Mobile/Responsive (Future): Add breakpoints and test on mobile
+
+**Outcome:**
+- Clear, actionable plan for a maintainable design system
+- Simpler, more robust foundation for future work
+- Timeboxed phases for better project tracking
 
 ---
 
@@ -123,7 +147,61 @@ Each entry follows the pattern:
 
 ---
 
-## Component Entries
+## 2025-12-13: Dark Mode Palette & Blog Layout - Intentionally Dated Aesthetic
+
+**Context**: Completed dark mode color palette and blog layout demo. Color palette includes charcoal backgrounds, brown accents, ochre/yellow highlights, and bright blue pulls. Typography uses small caps, accent colors, and muted body text.
+
+**Decision**: Finalize dark mode palette and document the intentionally "dated" aesthetic choice.
+
+**Palette Tokens** (Dark Mode):
+- `$bg-main`: #181a20 (Deep charcoal)
+- `$bg-accent`: #3a2c1a (Rich brown - masthead, accent)
+- `$bg-secondary`: #232323 (Slightly lighter charcoal - sidebar, footer)
+- `$text-main`: #c7c7b6 (Muted tan - body text)
+- `$text-accent`: #bfa16a (Brown - headings, accents)
+- `$text-cream`: #f5f5e6 (Off-white)
+- `$text-yellow`: #ffe066 (Ochre/yellow - alerts, info labels)
+- `$text-blue`: #4fc3f7 (Bright blue - pull quotes, borders)
+- `$text-code`: #39ff14 (Matrix green - code blocks)
+
+**Typography Hierarchy** (Dark Mode):
+- **H1**: Bright blue, normal weight, no small caps (pairs with pull quote)
+- **H2**: Small caps, accent brown, thin blue bottom border
+- **H3**: Bold, regular mixed case, no border (sidebar headings)
+- **Body**: Muted tan for comfortable reading in dark mode
+- **Code**: Matrix green on pure black with green border
+
+**Rationale for "Dated" Aesthetic**:
+The design intentionally evokes early-to-mid 2000s web design for several reasons:
+1. **Timelessness over trendiness**: Avoids rapid fashion cycles; will age more gracefully
+2. **Technical heritage**: Honors early web design and coding culture (Matrix green, brown/charcoal, small caps)
+3. **Readability focus**: Emphasizes legibility and clarity over trendy effects
+4. **Personality**: Warm brown + cool blue creates distinctive character without relying on modern trends
+5. **Functionality**: Solid colors, clear hierarchy, and accessible contrast take priority
+
+**Modern Design Critique** (Intentional Deviations):
+- ❌ Small caps on H2s: Feels formal/editorial rather than modern (intentional)
+- ❌ Brown accent color: Warmer than current trend (intentional)
+- ❌ Monochromatic backgrounds: Less textured/dynamic than contemporary design (intentional)
+- ❌ Thin borders: More editorial than modern micro-interactions (intentional)
+- ❌ Terminal-style code blocks: Retro aesthetic (intentional)
+
+**What Works Well**:
+- ✓ Excellent contrast and accessibility
+- ✓ Clean, functional typography hierarchy
+- ✓ Restrained palette (no gradients, minimal effects)
+- ✓ Distinctive character while remaining professional
+- ✓ Legibility prioritized over visual trends
+
+**Implementation**: See `examples/blog-layout.html` for live demonstration
+
+**Outcome**: 
+- Dark mode palette is finalized and intentional
+- Blog layout demonstrates real-world usage
+- Design aesthetic is purposeful, not accidental
+- Palette tokens are ready to codify in SCSS
+
+---
 
 ### Forms
 

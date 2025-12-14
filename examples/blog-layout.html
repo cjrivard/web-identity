@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Layout Demo - Dark</title>
+  <link rel="stylesheet" href="../dist/identity.css">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #181a20;
+      color: #c7c7b6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: system-ui, sans-serif;
+    }
+    .masthead {
+      background: #3a2c1a;
+      color: #f5f5e6;
+      padding: 2rem 1.5rem 1rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .masthead nav {
+      display: flex;
+      gap: 2rem;
+      font-variant: small-caps;
+      font-weight: 600;
+    }
+    .container {
+      display: flex;
+      flex-direction: row;
+      max-width: 1200px;
+      margin: 2rem auto;
+      gap: 2rem;
+      flex: 1 0 auto;
+      align-items: flex-start;
+      width: calc(100% - 2rem);
+      padding: 0 1rem;
+      box-sizing: border-box;
+    }
+    main {
+      flex: 3 1 0;
+      background: #181a20;
+      padding: 2rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 2px 8px #0002;
+      min-width: 0;
+    }
+    .sidebar {
+      flex: 1 0 220px;
+      background: #232323;
+      color: #f5f5e6;
+      padding: 2rem 1rem;
+      border-left: 3px solid #3a2c1a;
+      border-radius: 0.5rem;
+      min-width: 220px;
+      max-width: 320px;
+      box-sizing: border-box;
+    }
+    h1, .accent-head {
+      color: #4fc3f7;
+      font-weight: 400;
+      font-variant: normal;
+      margin-top: 0;
+    }
+    h2, .accent-subhead {
+      color: #bfa16a;
+      font-weight: 600;
+      font-variant: small-caps;
+      margin-top: 2rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid #4fc3f7;
+    }
+    h3 {
+      color: #bfa16a;
+      font-weight: 700;
+      font-variant: normal;
+      margin-top: 1.5rem;
+    }
+    .muted {
+      color: #c7c7b6;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #3a2c1a;
+      margin: 2rem 0;
+    }
+    pre {
+      background: #000000;
+      color: #39ff14;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      border: 2px solid #39ff14;
+      overflow-x: auto;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+    pre::-webkit-scrollbar {
+      height: 8px;
+    }
+    pre::-webkit-scrollbar-track {
+      background: #000000;
+    }
+    pre::-webkit-scrollbar-thumb {
+      background: #39ff14;
+      border-radius: 4px;
+    }
+    footer {
+      background: #232323;
+      color: #bfa16a;
+      text-align: center;
+      padding: 1.5rem 0 1rem 0;
+      border-top: 2px solid #3a2c1a;
+      margin-top: 3rem;
+      flex-shrink: 0;
+    }
+    @media (max-width: 900px) {
+      .container { flex-direction: column; gap: 0; }
+      .sidebar {
+        border-left: none;
+        border-top: 3px solid #3a2c1a;
+        margin-top: 2rem;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <nav>
+      <span>Home</span>
+      <span>About</span>
+      <span>Blog</span>
+      <span>Contact</span>
+    </nav>
+  </header>
+  <div class="container">
+    <main>
+      <div style="background:#23293a;padding:2rem;border-radius:0.5rem;margin-bottom:2rem;">
+        <h1 class="accent-head">Blog Title: The Art of Color Systems</h1>
+        <blockquote style="color:#4fc3f7;margin:1.5rem 0 0 0;border-left:3px solid #4fc3f7;padding-left:2rem;font-size:1.25rem;font-style:italic;">
+          "Color is the silent ambassador of your brand."
+        </blockquote>
+      </div>
+      <h2 class="accent-subhead">Section 1: Why Color Matters</h2>
+      <p class="muted">Color is more than just decoration—it's a tool for communication, accessibility, and brand identity. In this post, we'll explore how a well-crafted palette can elevate your web project, making it both beautiful and usable.</p>
+      <p class="muted">A good color system provides clear roles for each color: backgrounds, accents, alerts, and text. This clarity helps maintain consistency and makes future changes easier.</p>
+      <hr>
+      <h2 class="accent-subhead">Section 2: Building a Palette</h2>
+      <p class="muted">Start with a base background and a strong accent. For example, our dark mode uses a deep charcoal for the main background and a rich brown for accents. Add a secondary background for sidebars and footers, and choose text colors that are readable and harmonious.</p>
+      <p class="muted">Don't forget to test your palette for accessibility. Sufficient contrast is essential for all users, especially in dark mode.</p>
+      <hr>
+      <h2 class="accent-subhead">Section 3: Applying the System</h2>
+      <p class="muted">Once your tokens are defined, use them everywhere: in your SCSS variables, your component styles, and your documentation. This makes your design system robust and easy to maintain.</p>
+      <p class="muted">Below is a sample code block and an info alert to demonstrate the palette in action:</p>
+      <pre>// Example SCSS token usage
+$bg-main:      #181a20;
+$text-accent:  #bfa16a;</pre>
+      <div style="background:#2d2d1a;color:#c7c7b6;padding:1rem 1.5rem;border-radius:0.3rem;margin:1.5rem 0;">
+        <strong style="color:#ffe066;font-weight:400;">Info:</strong> Use role-based tokens for every color decision.
+      </div>
+      <hr>
+      <h2 class="accent-subhead">Section 4: A Real-World Example</h2>
+      <p class="muted">Imagine a blog post that needs to highlight code, show alerts, and maintain a clear hierarchy. With a codified palette, you can do all this with ease and consistency. Try resizing your browser or switching to light mode to see how the system adapts.</p>
+      <p class="muted">A thoughtful color system is the foundation of a great design system. By codifying your choices and visualizing them in real layouts, you ensure your project is both beautiful and maintainable.</p>
+    </main>
+    <aside class="sidebar">
+      <h3>Sidebar</h3>
+      <ul>
+        <li>Recent Posts</li>
+        <li>Categories</li>
+        <li>Tags</li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    &copy; 2025 Your Site Name. All rights reserved.
+  </footer>
+</body>
+</html>

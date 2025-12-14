@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Layout Demo - Dark (Refined)</title>
+  <link rel="stylesheet" href="../dist/identity.css">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #1a1d23;
+      color: #e5e7eb;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: system-ui, sans-serif;
+    }
+    .masthead {
+      background: #232629;
+      color: #e5e7eb;
+      padding: 2rem 1.5rem 1rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid #374151;
+    }
+    .masthead nav {
+      display: flex;
+      gap: 2rem;
+      font-weight: 500;
+      font-variant: normal;
+    }
+    .container {
+      display: flex;
+      flex-direction: row;
+      max-width: 1200px;
+      margin: 2rem auto;
+      gap: 2rem;
+      flex: 1 0 auto;
+      align-items: flex-start;
+      width: calc(100% - 2rem);
+      padding: 0 1rem;
+      box-sizing: border-box;
+    }
+    main {
+      flex: 3 1 0;
+      background: #1a1d23;
+      padding: 2rem;
+      border-radius: 0.5rem;
+      min-width: 0;
+    }
+    .sidebar {
+      flex: 1 0 220px;
+      background: #232629;
+      color: #e5e7eb;
+      padding: 2rem 1rem;
+      border-left: 6px solid #8b6f47;
+      border-radius: 0.5rem;
+      min-width: 220px;
+      max-width: 320px;
+      box-sizing: border-box;
+    }
+    h1, .accent-head {
+      color: #e5e7eb;
+      font-weight: 700;
+      font-variant: normal;
+      margin-top: 0;
+      font-size: 2.25rem;
+    }
+    h2, .accent-subhead {
+      color: #e5e7eb;
+      font-weight: 600;
+      font-variant: normal;
+      margin-top: 2rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid #374151;
+    }
+    h3 {
+      color: #e5e7eb;
+      font-weight: 600;
+      font-variant: normal;
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+    }
+    .muted {
+      color: #d1d5db;
+      line-height: 1.6;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #374151;
+      margin: 2rem 0;
+    }
+    a {
+      color: #4fc3f7;
+      text-decoration: none;
+    }
+    a:hover {
+      color: #06b6d4;
+      text-decoration: underline;
+    }
+    pre {
+      background: #0f1117;
+      color: #e5e7eb;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      border-left: 6px solid #39ff14;
+      overflow-x: auto;
+      max-width: 100%;
+      box-sizing: border-box;
+      font-size: 0.875rem;
+      line-height: 1.5;
+    }
+    blockquote {
+      margin: 1.5rem 0 0 0;
+      padding-left: 1rem;
+      border-left: 3px solid #4fc3f7;
+      font-size: 1.1rem;
+      font-style: italic;
+      color: #d1d5db;
+    }
+    .header-section {
+      background: #232629;
+      padding: 2rem;
+      border-radius: 0.5rem;
+      margin-bottom: 2rem;
+      border: 1px solid #374151;
+      border-left: 6px solid #4fc3f7;
+      border-radius: 0.5rem;
+    }
+    .header-section h1 {
+      margin-top: 0;
+      color: #e5e7eb;
+    }
+    .accent-button {
+      display: inline-block;
+      background: #8b6f47;
+      color: #1a1d23;
+      padding: 0.5rem 1.5rem;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 1rem;
+    }
+    .accent-button:hover {
+      background: #a0845a;
+    }
+    .info-block {
+      background: #232629;
+      color: #d1d5db;
+      padding: 1rem 1.5rem;
+      border-radius: 0.5rem;
+      border-left: 4px solid #d4af37;
+      margin: 1.5rem 0;
+    }
+    .info-block strong {
+      color: #d4af37;
+      font-weight: 600;
+    }
+    footer {
+      background: #232629;
+      color: #9ca3af;
+      text-align: center;
+      padding: 1.5rem 0 1rem 0;
+      border-top: 1px solid #374151;
+      margin-top: 3rem;
+      flex-shrink: 0;
+    }
+    @media (max-width: 900px) {
+      .container { flex-direction: column; gap: 0; }
+      .sidebar {
+        border-left: none;
+        border-top: 1px solid #374151;
+        margin-top: 2rem;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <nav>
+      <span>Home</span>
+      <span>About</span>
+      <span><a href="#" style="color: #4fc3f7;">Blog</a></span>
+      <span>Contact</span>
+    </nav>
+  </header>
+  <div class="container">
+    <main>
+      <div class="header-section">
+        <h1 class="accent-head">Blog Title: The Art of Color Systems</h1>
+        <blockquote>
+          "Color is the silent ambassador of your brand."
+        </blockquote>
+        <a href="#" class="accent-button">Read More</a>
+      </div>
+      <h2 class="accent-subhead">Section 1: Why Color Matters</h2>
+      <p class="muted">Color is more than just decoration—it's a tool for communication, accessibility, and brand identity. In this post, we'll explore how a well-crafted palette can elevate your web project, making it both beautiful and usable.</p>
+      <p class="muted">A good color system provides clear roles for each color: backgrounds, accents, alerts, and text. This clarity helps maintain consistency and makes future changes easier.</p>
+      <hr>
+      <h2 class="accent-subhead">Section 2: Building a Palette</h2>
+      <p class="muted">Start with a base background and a strong accent. For example, our refined dark mode uses deep charcoal for main backgrounds with subtle warm brown accents for interactive elements. The blue is reserved for links and subtle visual cues, while yellow appears only for alerts and important information.</p>
+      <p class="muted">This restrained approach keeps your distinctive color story—warm brown, cool blue, and cautious yellow—without overwhelming the interface. <a href="#">Learn more about color strategy</a>.</p>
+      <hr>
+      <h2 class="accent-subhead">Section 3: Applying the System</h2>
+      <p class="muted">Once your tokens are defined, use them everywhere: in your SCSS variables, your component styles, and your documentation. This makes your design system robust and easy to maintain.</p>
+      <p class="muted">Below is a sample code block and an info alert to demonstrate the palette in action:</p>
+      <pre>// Example SCSS token usage (Dark Refined)
+$bg-main:      #1a1d23;
+$bg-secondary: #232629;
+$text-primary: #e5e7eb;
+$accent-brown: #8b6f47;  // buttons, highlights
+$accent-blue:  #4fc3f7;  // links, subtle accents
+$alert-yellow: #d4af37;  // warnings only</pre>
+      <div class="info-block">
+        <strong>Info:</strong> Modern dark design balances functionality with distinctive character. Reserve your brand colors for moments that matter.
+      </div>
+      <hr>
+      <h2 class="accent-subhead">Section 4: The Refined Approach</h2>
+      <p class="muted">This refined dark mode keeps your warm/cool color story (brown + blue + yellow) but applies it strategically. Brown becomes a functional accent for buttons and highlights. Blue serves as a link color and subtle border accent. Yellow appears only in alerts and warnings.</p>
+      <p class="muted">The result is a dark interface that feels distinctive and personality-driven without relying on overwhelming color saturation. It's modern, accessible, and unmistakably yours.</p>
+    </main>
+    <aside class="sidebar">
+      <h3>Sidebar</h3>
+      <ul style="color: #d1d5db;">
+        <li>Recent Posts</li>
+        <li>Categories</li>
+        <li>Tags</li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    &copy; 2025 Your Site Name. All rights reserved.
+  </footer>
+</body>
+</html>

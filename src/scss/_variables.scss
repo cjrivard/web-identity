@@ -1,3 +1,4 @@
+$ms-link-blue:   #3794ff;  // MS dark theme link blue (VS Code, Windows Terminal)
 // Custom Bootstrap Variable Overrides
 // Customize Bootstrap's default variables here
 
@@ -19,6 +20,9 @@ $warning:       #78350f;  // Darker warm brown for better contrast with teal
 // $danger:        #dc3545;
 // $light:         #f8f9fa;
 // $dark:          #343a40;
+
+// Microsoft dark theme grey (VS Code, Windows Terminal, etc.)
+$ms-dark-grey:   #2d2d2d;  // Inspired by MS dark mode backgrounds
 
 // Typography
 // $font-family-sans-serif: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
