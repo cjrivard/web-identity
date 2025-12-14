@@ -248,6 +248,135 @@
 }
 
 // ============================================================================
+// BUTTON COMPONENTS (2025 Redesign)
+// ============================================================================
+
+// Base Button Styles (Light & Dark modes)
+@media (prefers-color-scheme: dark) {
+  button,
+  [type="button"],
+  [type="submit"],
+  [type="reset"] {
+    padding: $btn-padding-y $btn-padding-x;
+    font-size: $btn-font-size;
+    font-weight: $btn-font-weight;
+    line-height: $btn-line-height;
+    border-radius: $btn-border-radius;
+    border: $btn-border-width solid transparent;
+    cursor: pointer;
+    transition: $btn-transition;
+    font-family: $font-body;
+    text-decoration: none;
+    display: inline-block;
+    user-select: none;
+    
+    &:focus {
+      outline: none;
+      box-shadow: $btn-focus-shadow;
+    }
+    
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+  
+  // Primary Button
+  .btn-primary,
+  button:not([class*="btn"]),
+  [type="submit"] {
+    background-color: $btn-primary-bg-dark;
+    color: $btn-primary-text-dark;
+    
+    &:hover {
+      background-color: darken($btn-primary-bg-dark, 10%);
+    }
+    
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+  
+  // Secondary Button
+  .btn-secondary {
+    background-color: $btn-secondary-bg-dark;
+    color: $btn-secondary-text-dark;
+    border: 1px solid $dark-border;
+    
+    &:hover {
+      background-color: lighten($btn-secondary-bg-dark, 5%);
+    }
+    
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  button,
+  [type="button"],
+  [type="submit"],
+  [type="reset"] {
+    padding: $btn-padding-y $btn-padding-x;
+    font-size: $btn-font-size;
+    font-weight: $btn-font-weight;
+    line-height: $btn-line-height;
+    border-radius: $btn-border-radius;
+    border: $btn-border-width solid transparent;
+    cursor: pointer;
+    transition: $btn-transition;
+    font-family: $font-body;
+    text-decoration: none;
+    display: inline-block;
+    user-select: none;
+    
+    &:focus {
+      outline: none;
+      box-shadow: $btn-focus-shadow;
+    }
+    
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+  
+  // Primary Button
+  .btn-primary,
+  button:not([class*="btn"]),
+  [type="submit"] {
+    background-color: $btn-primary-bg-light;
+    color: $btn-primary-text-light;
+    
+    &:hover {
+      background-color: darken($btn-primary-bg-light, 10%);
+    }
+    
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+  
+  // Secondary Button
+  .btn-secondary {
+    background-color: $btn-secondary-bg-light;
+    color: $btn-secondary-text-light;
+    border: 1px solid $light-border;
+    
+    &:hover {
+      background-color: darken($btn-secondary-bg-light, 5%);
+    }
+    
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+}
+
+// ============================================================================
 // LEGACY COMPONENTS (kept for reference, remove as needed)
 // ============================================================================
 

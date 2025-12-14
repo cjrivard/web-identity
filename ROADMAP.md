@@ -13,7 +13,7 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 
 ## Phase 1: Foundation (Epic)
 **Goal:** Define color tokens (light/dark), base typography, and core layout samples
-**Status:** In Progress (37% complete)
+**Status:** In Progress (54% complete)
 
 ### 1.1 Color Tokens (PBI)
 **Status:** ✅ COMPLETE
@@ -38,12 +38,12 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 - **Commit:** `feat(epic/phase-1.2): Define typography system`
 
 ### 1.3 Base Styles (PBI)
-**Status:** Not Started
-- [ ] Set up base spacing scale (10m)
-- [ ] Define button base style (15m)
-- [ ] Add button variants (primary, secondary, etc.) (15m)
-- [ ] Add to `src/scss/_components.scss` (10m)
-- [ ] Document button/spacing conventions (10m)
+**Status:** ✅ COMPLETE
+- ✅ Set up base spacing scale (10m)
+- ✅ Define button base style (15m)
+- ✅ Add button variants (primary, secondary, etc.) (15m)
+- ✅ Add to `src/scss/_components.scss` (10m)
+- ✅ Document button/spacing conventions (10m)
 - **Est. Time:** 1h
 - **Commit:** `feat(epic/phase-1.3): Implement base styles and spacing`
 
@@ -165,7 +165,7 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 
 | Epic                        | PBIs | Est. Time | Status |
 |-----------------------------|------|-----------|--------|
-| Phase 1: Foundation         | 4    | 3-4 hours | 25% (1.1 complete) |
+| Phase 1: Foundation         | 4    | 3-4 hours | 54% (1.1, 1.2, 1.3 complete) |
 | Phase 2: Layouts            | 3    | 2-2.5 hrs | Not Started |
 | Phase 3: Documentation      | 2    | 1 hour    | Not Started |
 | Phase 4: Mobile/Responsive  | 2    | 2.5 hours | Future |

@@ -32,6 +32,20 @@
 - **Component structure:** Keep SCSS modular and reusable; avoid project-specific hacks.
 - **No JavaScript**: This repo is CSS/HTML only; JS is handled by consuming projects.
 
+## Time Tracking & Estimation
+- **Update `TIME-REPORTING.md`** after completing each PBI with actual time spent
+- Track columns: PBI, Description, Estimated, Actual, Variance, Planned (Y/N), Notes
+- **Planned (Y/N)**: Mark as "N" for unplanned work (iteration, discovery, scope expansion)
+- This ledger is critical for improving estimation accuracy over time and understanding AI pair-programming patterns
+- See `TIME-REPORTING.md` for detailed methodology and current observations
+
+### Future Visualization Ideas
+- **Planned vs Unplanned Time Breakdown** — Pie chart showing what % of work was planned scope vs rework/discovery
+  - Useful for identifying which PBIs had unclear scope or required iteration
+  - Helps calibrate future estimates: high-iteration work (design, CSS) may need 50-100% buffer vs. straightforward tasks
+- **Variance Trend Line** — Track if estimation accuracy improves over time as AI learns project patterns
+- **Time by Work Type** — Compare tokens (variables), components (CSS), vs documentation to understand which categories estimate accurately
+
 ## Integration Points
 - **Consuming projects** should link to `dist/identity.css` after Bootstrap 5 CSS.
 - **No direct NPM package yet**; copy CSS manually for now.

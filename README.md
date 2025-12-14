@@ -92,6 +92,16 @@ To use this theme in the work-journal project:
         └── identity.css    # Source of truth
 ```
 
+## Project Management & Time Tracking
+
+See **`TIME-REPORTING.md`** for detailed tracking of estimated vs. actual time per PBI.
+
+This ledger is essential for:
+- Calibrating future estimates
+- Understanding AI pair-programming patterns
+- Identifying scope creep and iteration depth
+- Improving estimation accuracy across different work types
+
 ## Design Principles
 
 - **Clean & Modern**: Minimal, focused interfaces

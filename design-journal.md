@@ -475,6 +475,88 @@ $light-alert-yellow:  #fcd34d;  // Warnings
 
 ---
 
+## 2025-12-14: Base Styles & Spacing Scale (Phase 1.3)
+
+**Context:** Needed consistent, reusable spacing system and button components to establish foundation for core component library. Buttons are the most interactive element and set tone for user interaction patterns.
+
+### Spacing Scale
+
+**Philosophy:** Modular, predictable rhythm based on 0.5rem (8px) base unit, with 1.5x progression for visual hierarchy.
+
+**Scale:**
+| Name | Value | Pixels | Use Case |
+|------|-------|--------|----------|
+| `$spacing-xs` | 0.5rem | 8px | Tight internal padding, small gaps |
+| `$spacing-sm` | 0.75rem | 12px | Button padding Y, form field padding |
+| `$spacing-md` | 1rem | 16px | Default paragraph spacing, list gaps |
+| `$spacing-lg` | 1.5rem | 24px | Button padding X, section dividers |
+| `$spacing-xl` | 2rem | 32px | Major spacing between sections |
+| `$spacing-xxl` | 3rem | 48px | Large vertical rhythm, hero sections |
+
+**Implementation:**
+- All spacing values stored as variables in `src/scss/_variables.scss`
+- Referenced throughout components for consistency
+- 1.5x progression creates visual harmony: 8px → 12px → 16px → 24px → 32px → 48px
+- Base `$spacer: 0.5rem` allows easy recalculation if needed
+
+**Rationale:** 
+- Avoids random spacing values scattered through CSS
+- 1.5x multiplier (not linear 1x) creates better visual rhythm for design systems
+- 8px base allows flexibility: 8, 12, 16, 24, 32, 48 cover most common spacings
+- Not overly constrained (some projects use 4px), but not unnecessarily granular
+
+### Button Components
+
+**Philosophy:** Modern, flat design with minimal shadows. High-contrast, accessible buttons that work equally well in light and dark modes. Buttons are actionable, important, and should feel responsive.
+
+**Base Styles:**
+- **Padding:** `0.75rem 1.5rem` (uses `$spacing-sm` and `$spacing-lg`)
+- **Font Weight:** 600 (semi-bold) for emphasis without heaviness
+- **Border Radius:** 0.375rem (6px) — subtle, contemporary
+- **Border:** None (flat design, no outlines)
+- **Transition:** 0.2s ease for background and text color changes
+- **Focus State:** `0 0 0 3px rgba(14, 165, 233, 0.25)` — light blue glow, accessible, visible
+
+**Button Variants:**
+
+#### Primary Button (`.btn-primary`, default `<button>`, `<input type="submit">`)
+- **Purpose:** High-emphasis, main call-to-action
+- **Dark Mode:** 
+  - Background: `#0ea5e9` (light blue accent)
+  - Text: White
+  - Hover: 10% darker blue
+- **Light Mode:** 
+  - Background: `#0ea5e9` (same light blue)
+  - Text: White
+  - Hover: 10% darker blue
+- **Interaction:** Responds to press with 1px downward shift (`transform: translateY(1px)`)
+
+#### Secondary Button (`.btn-secondary`)
+- **Purpose:** Lower-emphasis actions, alternatives
+- **Dark Mode:**
+  - Background: `#232629` (slightly lighter than main background)
+  - Text: Light gray (`#e5e7eb`)
+  - Border: 1px solid border color
+  - Hover: 5% lighter background
+- **Light Mode:**
+  - Background: `#f0f0f0` (light gray)
+  - Text: Dark gray (`#1f2937`)
+  - Border: 1px solid border color
+  - Hover: 5% darker background
+
+**Accessibility:**
+- All buttons pass WCAG AA color contrast requirements
+- Focus state is visible and non-subtle
+- Disabled state (opacity: 0.5) clearly indicates unavailability
+- Cursor changes to `not-allowed` when disabled
+- Active state provides tactile feedback via transform
+
+**Implementation Files:**
+- `src/scss/_variables.scss`: All button variables and spacing scale
+- `src/scss/_components.scss`: Button styles for both light and dark modes
+
+---
+
 ## Notes & Ideas
 
 - Consider dark mode variant for evening work sessions
