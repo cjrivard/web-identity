@@ -24,7 +24,8 @@
 | 1.1 | Color Tokens (finalization) | ~1:00 | 0:25 | -0:35 | Y | Reused Phase 1.1 from prior session; mostly documentation and cleanup |
 | 1.2 | Typography System | 1:00 | 2:00 | +1:00 | Y | Iterative refinement: font selection comparison, heading scale testing, definition list CSS Grid refactoring (5+ iterations), semantic HTML discussion, WCAG validation |
 | 1.3 | Base Styles & Spacing Scale | 1:00 | 0:45 | -0:15 | Y | Straightforward implementation: spacing scale variables (6 levels), button base styles (light/dark), primary/secondary variants, comprehensive documentation |
-| **Phase 1 Total** | **7 activities** | **~5:30** | **~5:05** | **-0:25** | — | Efficient execution; spacing/buttons faster than estimated; clear patterns emerging from prior typography work |
+| 1.4 | Core Components (Header, Footer, Card) | 1:00 | 0:45 | -0:15 | Y | Header/footer/card SCSS implementation with light/dark modes, example HTML page, design documentation; logo refinement was unplanned detour (~30-40 min) |
+| **Phase 1 Total** | **8 activities** | **~6:30** | **~5:50** | **-0:40** | — | Efficient execution; Phase 1 foundation complete; logo iteration was valuable but unplanned |
 
 ---
 

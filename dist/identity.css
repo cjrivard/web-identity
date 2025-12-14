@@ -12182,6 +12182,210 @@ textarea.form-control-lg {
     cursor: not-allowed;
   }
 }
+@media (prefers-color-scheme: dark) {
+  header,
+  .header {
+    background-color: #1a1d23;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+  header .logo,
+  .header .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  header .logo svg,
+  header .logo img,
+  .header .logo svg,
+  .header .logo img {
+    width: 40px;
+    height: 40px;
+  }
+  header nav,
+  .header nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  header nav a,
+  .header nav a {
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+  }
+  header nav a:hover,
+  .header nav a:hover {
+    color: #4fc3f7;
+  }
+}
+@media (prefers-color-scheme: light) {
+  header,
+  .header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+  header .logo,
+  .header .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  header .logo svg,
+  header .logo img,
+  .header .logo svg,
+  .header .logo img {
+    width: 40px;
+    height: 40px;
+  }
+  header nav,
+  .header nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  header nav a,
+  .header nav a {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+  }
+  header nav a:hover,
+  .header nav a:hover {
+    color: #0ea5e9;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  footer,
+  .footer {
+    background-color: #232629;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    color: #d1d5db;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 4rem;
+  }
+  footer a,
+  .footer a {
+    color: #4fc3f7;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  footer a:hover,
+  .footer a:hover {
+    text-decoration: underline;
+  }
+}
+@media (prefers-color-scheme: light) {
+  footer,
+  .footer {
+    background-color: #f9fafb;
+    border-top: 1px solid #e5e7eb;
+    padding: 1.5rem;
+    color: #6b7280;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 4rem;
+  }
+  footer a,
+  .footer a {
+    color: #0ea5e9;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  footer a:hover,
+  .footer a:hover {
+    text-decoration: underline;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .card {
+    background-color: #232629;
+    border: 1px solid #374151;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover {
+    border-color: rgba(79, 195, 247, 0.5);
+  }
+  .card .card-header {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  .card .card-header h3, .card .card-header .h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #e5e7eb;
+  }
+  .card .card-body {
+    color: #d1d5db;
+    line-height: 1.6;
+  }
+  .card .card-footer {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.85rem;
+    color: #d1d5db;
+  }
+}
+@media (prefers-color-scheme: light) {
+  .card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover {
+    border-color: rgba(14, 165, 233, 0.5);
+  }
+  .card .card-header {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .card .card-header h3, .card .card-header .h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1f2937;
+  }
+  .card .card-body {
+    color: #1f2937;
+    line-height: 1.6;
+  }
+  .card .card-footer {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e5e7eb;
+    font-size: 0.85rem;
+    color: #6b7280;
+  }
+}
 .bg-ms-dark-grey {
   background-color: #2d2d2d !important;
 }

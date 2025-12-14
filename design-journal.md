@@ -557,6 +557,84 @@ $light-alert-yellow:  #fcd34d;  // Warnings
 
 ---
 
+## 2025-12-14: Core Components System (Phase 1.4)
+
+**Context:** Needed core layout components (header, footer, card) to establish a foundation for all future site designs. These should be simple, flexible, and follow the established color and typography system.
+
+### Decisions
+
+#### Header Component
+- **Structure:** Horizontal flex layout with logo on left, navigation on right
+- **Logo:** 40px square SVG with optional text label (flexible)
+- **Navigation:** Simple inline links with hover effects
+- **Border:** Subtle bottom border (1px, low opacity)
+- **Spacing:** `$spacing-md` vertical, `$spacing-lg` horizontal
+- **Dark Mode:** #1a1d23 background, #c7c7b6 text, #4fc3f7 hover
+- **Light Mode:** #ffffff background, #666 text, #007acc hover
+
+**Rationale:** Minimal header keeps focus on content. Flexbox layout responsive without media queries. Logo placeholder allows SVG or image use.
+
+#### Footer Component
+- **Structure:** Center-aligned text block
+- **Border:** Subtle top border (1px, low opacity)
+- **Background:** Slightly darker than page (light: #f9fafb, dark: #232629)
+- **Text:** Muted color palette (light: #666, dark: #a0aec0)
+- **Typography:** Smaller font (0.9rem), flexible content
+- **Margin:** 4rem top spacing to separate from main content
+- **Links:** Color-coded with hover underline effect
+
+**Rationale:** Simple footer that doesn't distract from content. Margin keeps it visually separated. Muted colors signal secondary information.
+
+#### Card Component
+- **Structure:** Container with optional header, body, footer sections
+- **Border:** 1px border matching page theme, no shadow
+- **Border Radius:** 0.5rem (modest, not aggressive)
+- **Padding:** `$spacing-lg` (1.5rem) for breathing room
+- **Hover State:** Border color brightens on hover (blue tint)
+- **Sections:**
+  - `.card-header` - Optional header with title, bottom border separator
+  - `.card-body` - Main content area with standard line-height
+  - `.card-footer` - Optional footer with metadata/timestamp, lighter color
+- **Dark Mode:** #232629 background, #c7c7b6 text, #4fc3f7 hover border
+- **Light Mode:** #ffffff background, #444 text, #007acc hover border
+
+**Rationale:** No shadow keeps design flat and minimal. Cards are flexible—you can use all sections or just body. Hover state provides subtle interaction feedback. Border style consistent with input focus effects.
+
+### Implementation
+
+All components added to `src/scss/_components.scss` with paired `@media (prefers-color-scheme)` blocks for light/dark support.
+
+**Usage:**
+```html
+<!-- Header -->
+<header>
+  <a href="#" class="logo">Logo Text</a>
+  <nav>
+    <a href="#">Link</a>
+  </nav>
+</header>
+
+<!-- Card -->
+<div class="card">
+  <div class="card-header">
+    <h3>Title</h3>
+  </div>
+  <div class="card-body">Content</div>
+  <div class="card-footer">Footer text</div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025</p>
+</footer>
+```
+
+### Outcome
+
+Three core components established with consistent styling, light/dark mode support, and flexible HTML structures. Ready for use in Phase 2 layouts (header/footer layouts, card grids, etc.).
+
+---
+
 ## Notes & Ideas
 
 - Consider dark mode variant for evening work sessions
@@ -564,4 +642,6 @@ $light-alert-yellow:  #fcd34d;  // Warnings
 - Need good markdown preview styling for journal entries
 - Time picker component for activity logging
 - **Alert Star Icon**: Red/yellow star burst with black exclamation point in center - signature visual element for important alerts/warnings (from previous site design)
+
+
 

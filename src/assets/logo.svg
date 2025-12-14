@@ -1,0 +1,44 @@
+<svg
+  viewBox="0 0 200 200"
+  xmlns="http://www.w3.org/2000/svg"
+  class="cjrivard-logo"
+>
+  <!-- Background circle (optional, can be transparent or filled) -->
+  <circle
+    cx="100"
+    cy="100"
+    r="98"
+    fill="none"
+    stroke="white"
+    stroke-width="1"
+    class="logo-circle-border"
+  />
+
+  <!-- Outer pentagram (red) - 5 pointed star -->
+  <polygon
+    points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78"
+    fill="var(--logo-star-outer, #ff0000)"
+    class="logo-star-outer"
+  />
+
+  <!-- Middle pentagram (white) - 5 pointed star, properly scaled down -->
+  <polygon
+    points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93"
+    fill="var(--logo-star-middle, #ffffff)"
+    class="logo-star-middle"
+  />
+
+  <!-- Exclamation point in monospace font - scaled up 25% -->
+  <text
+    x="100"
+    y="115"
+    font-family="Consolas, 'Courier New', monospace"
+    font-size="80"
+    font-weight="normal"
+    text-anchor="middle"
+    fill="var(--logo-exclamation, #000000)"
+    class="logo-exclamation"
+  >
+    !
+  </text>
+</svg>

@@ -13,7 +13,7 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 
 ## Phase 1: Foundation (Epic)
 **Goal:** Define color tokens (light/dark), base typography, and core layout samples
-**Status:** In Progress (54% complete)
+**Status:** ✅ COMPLETE (100%)
 
 ### 1.1 Color Tokens (PBI)
 **Status:** ✅ COMPLETE
@@ -48,12 +48,12 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 - **Commit:** `feat(epic/phase-1.3): Implement base styles and spacing`
 
 ### 1.4 Core Components (PBI)
-**Status:** Not Started
-- [ ] Build header (15m)
-- [ ] Build footer (10m)
-- [ ] Build card (20m)
-- [ ] Add to `src/scss/_components.scss` (10m)
-- [ ] Document rationale in `design-journal.md` (5m)
+**Status:** ✅ COMPLETE
+- ✅ Build header (15m)
+- ✅ Build footer (10m)
+- ✅ Build card (20m)
+- ✅ Add to `src/scss/_components.scss` (10m)
+- ✅ Document rationale in `design-journal.md` (5m)
 - **Est. Time:** 1h
 - **Commit:** `feat(epic/phase-1.4): Build core components (header, footer, card)`
 

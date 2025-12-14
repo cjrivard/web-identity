@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logo Variants</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            padding: 2rem;
+            background: #f5f5f5;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 0.5rem;
+        }
+
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .logo-container h3 {
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            text-align: center;
+            color: #666;
+        }
+
+        svg {
+            width: 120px;
+            height: 120px;
+        }
+
+        .size-demo svg {
+            display: inline-block;
+            margin: 0 0.5rem;
+        }
+
+        .sizes {
+            display: flex;
+            align-items: flex-end;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .size-label {
+            font-size: 0.8rem;
+            color: #999;
+        }
+
+        code {
+            background: #f0f0f0;
+            padding: 0.25rem 0.5rem;
+            border-radius: 3px;
+            font-family: Consolas, monospace;
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        .dark-bg {
+            background: #1a1d23;
+            color: #e5e7eb;
+        }
+
+        .dark-bg .logo-container {
+            background: #232629;
+            color: #e5e7eb;
+        }
+
+        .dark-bg h3 {
+            color: #a0aec0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Chris Rivard Logo System</h1>
+    <p>Scalable, themeable logo for web projects, emails, and branding.</p>
+
+    <!-- Original/Primary Colors -->
+    <h2>Original (Primary) — Red + Yellow + Black</h2>
+    <div class="logo-grid">
+        <div class="logo-container">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="white" stroke-width="2"/>
+                <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#ff0000"/>
+                <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#ffffff"/>
+                <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#000000">!</text>
+            </svg>
+            <h3>Default (120px)</h3>
+            <code>--logo-star-outer: #ff0000</code>
+            <code>--logo-exclamation: #000000</code>
+        </div>
+
+        <div class="logo-container">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width: 80px; height: 80px;">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="white" stroke-width="2"/>
+                <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#ff0000"/>
+                <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#ffffff"/>
+                <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#000000">!</text>
+            </svg>
+            <h3>Favicon Size (80px)</h3>
+        </div>
+
+        <div class="logo-container">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width: 32px; height: 32px;">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="white" stroke-width="2"/>
+                <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#ff0000"/>
+                <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#ffffff"/>
+                <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#000000">!</text>
+            </svg>
+            <h3>Icon Size (32px)</h3>
+        </div>
+    </div>
+
+    <!-- 2025 Palette Variant -->
+    <h2>2025 Palette Variant — Light Blue + Brown</h2>
+    <div class="logo-grid">
+        <div class="logo-container">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+                <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#0ea5e9"/>
+                <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#f5f5e6"/>
+                <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#000000">!</text>
+            </svg>
+            <h3>Light Blue + Brown</h3>
+            <code>--logo-star-outer: #0ea5e9</code>
+            <code>--logo-exclamation: #000000</code>
+        </div>
+
+        <div class="logo-container">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="#d1d5db" stroke-width="2"/>
+                <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#4fc3f7"/>
+                <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#f5f5e6"/>
+                <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#ffffff">!</text>
+            </svg>
+            <h3>Dark Mode Version</h3>
+            <code>--logo-star-outer: #4fc3f7</code>
+            <code>--logo-exclamation: #ffffff</code>
+        </div>
+    </div>
+
+    <!-- Monochrome Variants -->
+    <h2>Monochrome — Black on White / White on Black</h2>
+    <div class="logo-grid">
+        <div class="logo-container">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="#1f2937" stroke-width="2"/>
+                <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#1f2937"/>
+                <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#ffffff"/>
+                <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#000000">!</text>
+            </svg>
+            <h3>Black on White (Print)</h3>
+        </div>
+
+        <div class="logo-container dark-bg">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="#ffffff" stroke-width="2"/>
+                <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#ffffff"/>
+                <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#1a1d23"/>
+                <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#1a1d23">!</text>
+            </svg>
+            <h3>White on Black (Dark)</h3>
+        </div>
+    </div>
+
+    <!-- Watermark/Background Usage -->
+    <h2>Watermark Usage (Low Opacity Background)</h2>
+    <div style="background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%); padding: 2rem; border-radius: 8px; position: relative; min-height: 200px; overflow: hidden;">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="position: absolute; right: -20px; top: -20px; width: 300px; height: 300px; opacity: 0.08;">
+            <circle cx="100" cy="100" r="98" fill="none" stroke="#1f2937" stroke-width="2"/>
+            <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#1f2937"/>
+            <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#ffffff"/>
+            <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#000000">!</text>
+        </svg>
+        <div style="position: relative; z-index: 1;">
+            <h3>Light Background with Watermark</h3>
+            <p>Content sits on top. Watermark at 8% opacity, positioned in corner.</p>
+        </div>
+    </div>
+
+    <div style="background: #1a1d23; color: #e5e7eb; padding: 2rem; border-radius: 8px; position: relative; min-height: 200px; overflow: hidden; margin-top: 1rem;">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="position: absolute; left: -40px; bottom: -40px; width: 300px; height: 300px; opacity: 0.08;">
+            <circle cx="100" cy="100" r="98" fill="none" stroke="#ffffff" stroke-width="2"/>
+            <polygon points="100,10 125.88,58.78 172.63,58.78 137.82,91.48 163.5,135.22 100,102.52 36.5,135.22 62.18,91.48 27.37,58.78 74.12,58.78" fill="#ffffff"/>
+            <polygon points="100,35 119.1,68.93 157.63,68.93 127.5,94.47 146.6,128.4 100,102.87 53.4,128.4 72.5,94.47 42.37,68.93 80.9,68.93" fill="#1a1d23"/>
+            <text x="100" y="115" font-family="Consolas, monospace" font-size="55" font-weight="bold" text-anchor="middle" fill="#ffffff">!</text>
+        </svg>
+        <div style="position: relative; z-index: 1;">
+            <h3>Dark Background with Watermark</h3>
+            <p>Content sits on top. Watermark at 8% opacity, positioned in corner.</p>
+        </div>
+    </div>
+
+</body>
+</html>

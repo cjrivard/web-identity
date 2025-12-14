@@ -404,6 +404,242 @@
 // Document each in design-journal.md with rationale
 // ----------------------------------------------------------------------------
 
+// ============================================================================
+// HEADER COMPONENT (Phase 1.4)
+// ============================================================================
+
+// Dark Mode Header
+@media (prefers-color-scheme: dark) {
+  header,
+  .header {
+    background-color: $dark-bg-main;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: $spacing-md $spacing-lg;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $spacing-lg;
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: $spacing-sm;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 600;
+      font-size: 1.1rem;
+      
+      svg,
+      img {
+        width: 40px;
+        height: 40px;
+      }
+    }
+    
+    nav {
+      display: flex;
+      gap: $spacing-lg;
+      align-items: center;
+      
+      a {
+        color: $dark-text-secondary;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: color 0.2s ease;
+        
+        &:hover {
+          color: $dark-accent-blue;
+        }
+      }
+    }
+  }
+}
+
+// Light Mode Header
+@media (prefers-color-scheme: light) {
+  header,
+  .header {
+    background-color: $light-bg-main;
+    border-bottom: 1px solid $light-border;
+    padding: $spacing-md $spacing-lg;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $spacing-lg;
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: $spacing-sm;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 600;
+      font-size: 1.1rem;
+      
+      svg,
+      img {
+        width: 40px;
+        height: 40px;
+      }
+    }
+    
+    nav {
+      display: flex;
+      gap: $spacing-lg;
+      align-items: center;
+      
+      a {
+        color: $light-text-secondary;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: color 0.2s ease;
+        
+        &:hover {
+          color: $light-accent-blue;
+        }
+      }
+    }
+  }
+}
+
+// ============================================================================
+// FOOTER COMPONENT (Phase 1.4)
+// ============================================================================
+
+// Dark Mode Footer
+@media (prefers-color-scheme: dark) {
+  footer,
+  .footer {
+    background-color: $dark-bg-secondary;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: $spacing-lg;
+    color: $dark-text-secondary;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 4rem;
+    
+    a {
+      color: $dark-accent-blue;
+      text-decoration: none;
+      transition: color 0.2s ease;
+      
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+// Light Mode Footer
+@media (prefers-color-scheme: light) {
+  footer,
+  .footer {
+    background-color: $light-bg-secondary;
+    border-top: 1px solid $light-border;
+    padding: $spacing-lg;
+    color: $light-text-secondary;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 4rem;
+    
+    a {
+      color: $light-accent-blue;
+      text-decoration: none;
+      transition: color 0.2s ease;
+      
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+// ============================================================================
+// CARD COMPONENT (Phase 1.4)
+// ============================================================================
+
+// Dark Mode Card
+@media (prefers-color-scheme: dark) {
+  .card {
+    background-color: $dark-bg-secondary;
+    border: 1px solid $dark-border;
+    border-radius: 0.5rem;
+    padding: $spacing-lg;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    
+    &:hover {
+      border-color: rgba(79, 195, 247, 0.5);
+    }
+    
+    .card-header {
+      margin-bottom: $spacing-md;
+      padding-bottom: $spacing-md;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      
+      h3 {
+        margin: 0;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: $dark-text-primary;
+      }
+    }
+    
+    .card-body {
+      color: $dark-text-secondary;
+      line-height: 1.6;
+    }
+    
+    .card-footer {
+      margin-top: $spacing-md;
+      padding-top: $spacing-md;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 0.85rem;
+      color: $dark-text-secondary;
+    }
+  }
+}
+
+// Light Mode Card
+@media (prefers-color-scheme: light) {
+  .card {
+    background-color: $light-bg-main;
+    border: 1px solid $light-border;
+    border-radius: 0.5rem;
+    padding: $spacing-lg;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    
+    &:hover {
+      border-color: rgba(14, 165, 233, 0.5);
+    }
+    
+    .card-header {
+      margin-bottom: $spacing-md;
+      padding-bottom: $spacing-md;
+      border-bottom: 1px solid $light-border;
+      
+      h3 {
+        margin: 0;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: $light-text-primary;
+      }
+    }
+    
+    .card-body {
+      color: $light-text-primary;
+      line-height: 1.6;
+    }
+    
+    .card-footer {
+      margin-top: $spacing-md;
+      padding-top: $spacing-md;
+      border-top: 1px solid $light-border;
+      font-size: 0.85rem;
+      color: $light-text-secondary;
+    }
+  }
+}
+
 // Utility: MS dark grey background for demo swatch
 .bg-ms-dark-grey {
 	background-color: $ms-dark-grey !important;
