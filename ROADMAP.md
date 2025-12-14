@@ -77,6 +77,38 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 
 - [ ] Add responsive breakpoints and test on mobile devices
 
+## Phase 5: WordPress Theme (Future)
+**Goal:** Convert Web Identity design system into a custom WordPress theme
+**Status:** Future (Post-2025, after core design system is complete)
+
+### 5.1 Theme Structure
+- [ ] Set up WordPress theme scaffolding (`functions.php`, `style.css`, templates)
+- [ ] Migrate SCSS variables to theme
+- [ ] Implement WordPress theme hooks and filters
+
+### 5.2 Core Templates
+- [ ] Create template files (single.php, archive.php, header.php, footer.php, sidebar.php)
+- [ ] Build blog post layout with light/dark mode support
+- [ ] Implement navigation, breadcrumbs, pagination
+
+### 5.3 Pop-Art Design Elements
+- [ ] Develop text-based hero/section headers (no image dependency)
+- [ ] Create stylized typography treatments (borders, backgrounds, color overlays)
+- [ ] Design pop-art inspired accent shapes and borders using CSS only
+- [ ] Build featured content cards with bold color blocks
+
+### 5.4 Customizer & Settings
+- [ ] Add WordPress Customizer support for light/dark mode toggle
+- [ ] Allow color scheme switching in admin panel
+- [ ] Document theme usage and customization options
+
+### 5.5 Accessibility & Testing
+- [ ] Test theme with WordPress accessibility standards
+- [ ] Validate WCAG AA compliance for both light/dark modes
+- [ ] Test on Twenty Fifteen migration path (if replacing)
+
+**Note:** This theme will demonstrate the design system's reusability and serve as primary showcase for future projects.
+
 ---
 
 ## Timeboxing Estimate
@@ -88,6 +120,34 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 | Example pages & docs        | 0.5 day   |
 | Review & polish             | 0.5 day   |
 | **Total (initial relaunch)**| **2-3 days** |
+| WordPress Theme (Phase 5)   | **5-7 days** (future) |
+
+---
+
+## Design Notes for Future Work
+
+### Blog Post (Scheduled: December 14, 2025)
+- Topic: "From Dated to Modern: A Design System Evolution"
+- Content: Progression of dark-mode design (dated → refined), light-mode approach, color system rationale
+- Visuals: Screenshots of `blog-layout.html`, `dark-blog-refined.html`, `light-blog.html`
+- Current Theme: Twenty Fifteen (will migrate to Web Identity theme in Phase 5)
+
+### Pop-Art Design Elements (For WordPress Theme)
+**Context:** User prefers text-based, no hero images; pop-art style aesthetic
+**Future Implementation Ideas:**
+- Bold typography with color-block backgrounds
+- Geometric shapes using CSS borders/pseudo-elements
+- Layered text effects with contrasting colors
+- Featured post cards with pop-art color combinations
+- Accent borders and dividers in bright colors
+- No image dependencies; pure CSS + typography
+
+**Example Approach:**
+- Large, bold h2 headers with full-width color backgrounds
+- Cards with alternating color schemes (blue bg + yellow text, brown bg + white text)
+- Thick geometric borders on featured content
+- Color transitions between sections
+- Emphasis on whitespace + color contrast over images
 
 ---
 
@@ -96,6 +156,7 @@ Start simple, document every decision, validate with real use. Avoid complex gra
 1. Approve or adjust this plan.
 2. Begin with color/typography tokens and base layouts.
 3. Document every major decision in `design-journal.md` as you go.
+4. After Phase 1-3 complete, plan WordPress theme development.
 
 ---
 

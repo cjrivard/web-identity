@@ -203,6 +203,71 @@ The design intentionally evokes early-to-mid 2000s web design for several reason
 
 ---
 
+## 2025-12-13: Light Mode Palette & Modern Refinement
+
+**Context**: Completed light mode color palette as counterpoint to dark mode. Light mode follows modern design principles: clean whites, subtle grays, minimal ornamentation.
+
+**Palette Tokens** (Light Mode):
+- `$light-bg-main`: #ffffff (Clean white)
+- `$light-bg-secondary`: #f9fafb (Soft light gray)
+- `$light-text-primary`: #1f2937 (Dark gray)
+- `$light-text-secondary`: #6b7280 (Medium gray)
+- `$light-border`: #e5e7eb (Subtle gray)
+- `$light-accent-blue`: #0ea5e9 (Soft blue - links, accents)
+- `$light-accent-brown`: #8b6f47 (Brown - buttons, highlights)
+- `$light-alert-yellow`: #fcd34d (Yellow - warnings)
+
+**Design Principles** (Light Mode):
+- **Whitespace over effects**: Generous padding, no gradients
+- **Subtle separators**: 1px borders in light gray, not dominant
+- **Accessible contrast**: All text meets WCAG AA standards
+- **Typography-first**: Font weights and hierarchy do heavy lifting
+- **Minimal ornamentation**: No small caps, borders, or formal styling
+
+**Rationale:**
+The light mode deliberately contrasts with dark mode. Where dark mode is intentionally dated and personality-driven, light mode is contemporary and functional. This gives the design system flexibility: use dark mode for personal/editorial projects, light mode for modern/professional contexts.
+
+**Implementation**: See `examples/light-blog.html` for live demonstration
+
+---
+
+## 2025-12-13: SCSS Variables Codified (Light & Dark)
+
+**Context**: Both light and dark mode palettes finalized. Time to codify in SCSS for reusability across components.
+
+**Location**: `src/scss/_variables.scss`
+
+**Dark Mode Variables:**
+```scss
+$dark-bg-main:        #1a1d23;
+$dark-bg-secondary:   #232629;
+$dark-text-primary:   #e5e7eb;
+$dark-text-secondary: #d1d5db;
+$dark-border:         #374151;
+$dark-accent-blue:    #4fc3f7;  // Links, accents
+$dark-accent-brown:   #8b6f47;  // Buttons, highlights
+$dark-alert-yellow:   #d4af37;  // Warnings
+$dark-code-green:     #39ff14;  // Matrix green
+```
+
+**Light Mode Variables:**
+```scss
+$light-bg-main:       #ffffff;
+$light-bg-secondary:  #f9fafb;
+$light-text-primary:  #1f2937;
+$light-text-secondary:#6b7280;
+$light-border:        #e5e7eb;
+$light-accent-blue:   #0ea5e9;  // Links, accents
+$light-accent-brown:  #8b6f47;  // Buttons, highlights
+$light-alert-yellow:  #fcd34d;  // Warnings
+```
+
+**Next Steps**: Use these variables in `_components.scss` to build reusable light/dark component library.
+
+**Implementation**: `src/scss/_variables.scss` (now complete)
+
+---
+
 ### Forms
 
 ## 2025-11-10: Form Input Pattern - Floating Labels with Icons

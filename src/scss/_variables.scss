@@ -2,9 +2,34 @@ $ms-link-blue:   #3794ff;  // MS dark theme link blue (VS Code, Windows Terminal
 // Custom Bootstrap Variable Overrides
 // Customize Bootstrap's default variables here
 
-// ----------------------------------------------------------------------------
-// COLOR PALETTE - Inspired by Monkey King shirt & favorite jacket
-// ----------------------------------------------------------------------------
+// ============================================================================
+// COLOR PALETTE - LIGHT MODE (2025 Redesign)
+// ============================================================================
+$light-bg-main:       #ffffff;
+$light-bg-secondary:  #f9fafb;
+$light-text-primary:  #1f2937;
+$light-text-secondary:#6b7280;
+$light-border:        #e5e7eb;
+$light-accent-blue:   #0ea5e9;  // Links, accents
+$light-accent-brown:  #8b6f47;  // Buttons, highlights
+$light-alert-yellow:  #fcd34d;  // Warnings
+
+// ============================================================================
+// COLOR PALETTE - DARK MODE (2025 Redesign - Refined)
+// ============================================================================
+$dark-bg-main:        #1a1d23;
+$dark-bg-secondary:   #232629;
+$dark-text-primary:   #e5e7eb;
+$dark-text-secondary: #d1d5db;
+$dark-border:         #374151;
+$dark-accent-blue:    #4fc3f7;  // Links, accents
+$dark-accent-brown:   #8b6f47;  // Buttons, highlights
+$dark-alert-yellow:   #d4af37;  // Warnings
+$dark-code-green:     #39ff14;  // Matrix green for code
+
+// ============================================================================
+// ORIGINAL BOOTSTRAP OVERRIDES (Legacy - kept for reference)
+// ============================================================================
 // Primary: Teal/Cyan - technical, modern, energetic
 $primary:       #06b6d4;  // Brighter cyan/teal for better readability
 
