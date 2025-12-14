@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Identity Typography Samples</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      background: #181818;
+      color: #c7c7b6;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    
+    h1 {
+      color: #4fc3f7;
+      margin-bottom: 2rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    
+    .samples {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+    
+    .sample {
+      background: #232323;
+      border: 1px solid #333;
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+    }
+    
+    .sample-title {
+      color: #bfa16a;
+      font-size: 0.9rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #333;
+      padding-bottom: 0.5rem;
+    }
+    
+    .sample h2 {
+      margin: 1.5rem 0 0.5rem 0;
+      font-size: 1.8rem;
+      color: #bfa16a;
+    }
+    
+    .sample h3 {
+      margin: 1rem 0 0.5rem 0;
+      font-size: 1.2rem;
+      color: #f5f5e6;
+    }
+    
+    .sample p {
+      margin: 1rem 0;
+      font-size: 1rem;
+      color: #c7c7b6;
+    }
+    
+    /* Georgia Sample */
+    .georgia h2,
+    .georgia h3 {
+      font-family: Georgia, serif;
+    }
+    
+    .georgia p {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    
+    /* Times New Roman Sample */
+    .times h2,
+    .times h3 {
+      font-family: "Times New Roman", Times, serif;
+    }
+    
+    .times p {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    
+    /* Courier New Sample */
+    .courier h2,
+    .courier h3 {
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      font-variant: small-caps;
+      letter-spacing: 0.05em;
+    }
+    
+    .courier p {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    
+    .comparison {
+      background: #232323;
+      border: 1px solid #333;
+      border-radius: 0.5rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    
+    .comparison h2 {
+      color: #4fc3f7;
+      margin-bottom: 1rem;
+    }
+    
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    
+    .comparison-item {
+      border: 1px solid #333;
+      border-radius: 0.3rem;
+      padding: 1rem;
+    }
+    
+    .comparison-item h3 {
+      color: #bfa16a;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .comparison-item p {
+      font-size: 0.95rem;
+    }
+    
+    .georgia-comp h3 { font-family: Georgia, serif; }
+    .times-comp h3 { font-family: "Times New Roman", Times, serif; }
+    .courier-comp h3 { font-family: "Courier New", Courier, monospace; font-weight: bold; font-variant: small-caps; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Web Identity Typography Samples</h1>
+    <p style="font-size: 0.95rem; color: #a0a0a0; margin-bottom: 1rem;">Light Theme: Georgia + System Sans | Dark Theme: Monospace options below</p>
+    
+    <!-- Light Theme Sample -->
+    <div class="comparison" style="margin-bottom: 2rem;">
+      <h2 style="margin-bottom: 1rem;">Light Theme: Georgia + System Sans</h2>
+      <div class="georgia" style="padding: 1.5rem; background: #f8f5f2; color: #222; border-radius: 0.5rem;">
+        <h2 style="color: #78350f; font-size: 1.8rem; margin-bottom: 0.5rem;">Warm & Welcoming Header</h2>
+        <h3 style="color: #2d2d2d; font-size: 1.2rem; margin-bottom: 1rem;">Elegant serif paired with clean sans-serif body</h3>
+        <p style="color: #444; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0.5rem 0;">Georgia headers bring warmth and editorial sophistication to light backgrounds. This pairing works beautifully for documentation and narrative-focused sites, with excellent readability and a timeless aesthetic.</p>
+      </div>
+    </div>
+    
+    <p style="font-size: 0.95rem; color: #a0a0a0; margin-bottom: 2rem;">Dark Theme: Compare monospaced header fonts</p>
+    
+    <div class="samples">
+      <!-- Courier New -->
+      <div class="sample courier">
+        <div class="sample-title">Courier New (Most Retro)</div>
+        <h2 style="font-family: 'Courier New', Courier, monospace;">Classic Terminal</h2>
+        <h3 style="font-family: 'Courier New', Courier, monospace;">Unmistakably 90s</h3>
+        <p>The original web monospace. Slightly chunky but authentic. Maximum retro feel, echoes early web and terminal aesthetic. Perfect if you want to lean hard into intentional datedness.</p>
+        <p><strong>Feel:</strong> Retro, obvious, iconic.</p>
+      </div>
+      
+      <!-- Consolas -->
+      <div class="sample courier">
+        <div class="sample-title">Consolas (My Pick)</div>
+        <h2 style="font-family: Consolas, monospace;">Modern-Retro Balance</h2>
+        <h3 style="font-family: Consolas, monospace;">Clean & Technical</h3>
+        <p>Modern, designed by Microsoft, used in Visual Studio. Crisp and readable while maintaining technical heritage. Less obviously dated than Courier, but still feels intentionally retro. Best balance of aesthetics.</p>
+        <p><strong>Feel:</strong> Professional, technical, contemporary-retro.</p>
+      </div>
+      
+      <!-- Monaco -->
+      <div class="sample courier">
+        <div class="sample-title">Monaco (Warm Retro)</div>
+        <h2 style="font-family: Monaco, monospace;">2000s Mac Aesthetic</h2>
+        <h3 style="font-family: Monaco, monospace;">Warm & Distinctive</h3>
+        <p>Classic Mac OS font, very 2000s. Feels warmer and more distinctive than Courier. Good personality while staying technical. Works well with your brown and blue palette.</p>
+        <p><strong>Feel:</strong> Warm, nostalgic, Mac-era.</p>
+      </div>
+      
+      <!-- Menlo -->
+      <div class="sample courier">
+        <div class="sample-title">Menlo (Modern Clean)</div>
+        <h2 style="font-family: Menlo, monospace;">Contemporary Technical</h2>
+        <h3 style="font-family: Menlo, monospace;">Xcode Inspired</h3>
+        <p>Modern replacement for Monaco on newer Macs. Very clean and readable, less retro than others. If you want monospace aesthetic but less "dated" feeling. Good for technical documentation.</p>
+        <p><strong>Feel:</strong> Modern, clean, contemporary.</p>
+      </div>
+    </div>
+    
+    <!-- Monospaced Comparison Chart -->
+    <div class="comparison">
+      <h2>Monospaced Fonts: Quick Comparison</h2>
+      <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+        <thead>
+          <tr style="border-bottom: 2px solid #4fc3f7;">
+            <th style="text-align: left; padding: 0.75rem; color: #4fc3f7;">Font</th>
+            <th style="text-align: left; padding: 0.75rem; color: #4fc3f7;">Retro Level</th>
+            <th style="text-align: left; padding: 0.75rem; color: #4fc3f7;">Best For</th>
+            <th style="text-align: left; padding: 0.75rem; color: #4fc3f7;">Feel</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid #333;">
+            <td style="padding: 0.75rem;"><strong>Courier New</strong></td>
+            <td style="padding: 0.75rem;">Maximum</td>
+            <td style="padding: 0.75rem;">Ironic retro sites</td>
+            <td style="padding: 0.75rem;">Chunky, iconic, 90s</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #333; background: #1a1a1a;">
+            <td style="padding: 0.75rem;"><strong>Consolas</strong> ✨</td>
+            <td style="padding: 0.75rem;">Moderate</td>
+            <td style="padding: 0.75rem;">Technical + balanced</td>
+            <td style="padding: 0.75rem;">Clean, VS-inspired, readable</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #333;">
+            <td style="padding: 0.75rem;"><strong>Monaco</strong></td>
+            <td style="padding: 0.75rem;">Warm retro</td>
+            <td style="padding: 0.75rem;">2000s Mac aesthetic</td>
+            <td style="padding: 0.75rem;">Distinctive, warm, nostalgic</td>
+          </tr>
+          <tr>
+            <td style="padding: 0.75rem;"><strong>Menlo</strong></td>
+            <td style="padding: 0.75rem;">Low</td>
+            <td style="padding: 0.75rem;">Modern technical</td>
+            <td style="padding: 0.75rem;">Clean, contemporary, Xcode</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    
+    <!-- Final Recommendation -->
+    <div class="comparison">
+      <h2>Typography Decision Summary</h2>
+      <p style="margin: 1rem 0;"><strong>Light Theme:</strong> Georgia headers + System sans-serif body</p>
+      <p style="color: #a0a0a0; margin: 0.5rem 0 1rem 0;">Warm, editorial, sophisticated. Perfect for light backgrounds.</p>
+      
+      <p style="margin: 1rem 0;"><strong>Dark Theme:</strong> Consolas headers + System sans-serif body</p>
+      <p style="color: #a0a0a0; margin: 0.5rem 0;">Modern-retro balance. Technical heritage without being too 90s. Crisp and readable on dark backgrounds.</p>
+      
+      <p style="margin: 2rem 0 0 0; padding-top: 1rem; border-top: 1px solid #333; color: #bfa16a;"><strong>Next Step:</strong> Define heading scale (h1-h6 sizes) and font weights.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -49,6 +49,67 @@ $warning:       #78350f;  // Darker warm brown for better contrast with teal
 // Microsoft dark theme grey (VS Code, Windows Terminal, etc.)
 $ms-dark-grey:   #2d2d2d;  // Inspired by MS dark mode backgrounds
 
+// ============================================================================
+// TYPOGRAPHY (2025 Redesign)
+// ============================================================================
+
+// Font Stacks
+$font-body:      -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$font-heading-light:   Georgia, serif;  // Light mode: warm, editorial serif
+$font-heading-dark:    Consolas, monospace;  // Dark mode: technical monospace
+
+// Heading Scale (Tight Hierarchy)
+$h1-font-size:   2rem;
+$h1-font-weight: 400;  // Normal weight for modern feel
+$h1-color-dark:  #4fc3f7;  // Bright blue on dark backgrounds
+$h1-color-light: #007acc;  // VS Code blue on light backgrounds
+
+$h2-font-size:   1.3rem;
+$h2-font-weight: 700;  // Bold for distinction
+$h2-color-dark:  #bfa16a;  // Brown accent on dark backgrounds
+$h2-color-light: #78350f;  // Darker brown on light backgrounds
+$h2-border-dark: 1px solid #bfa16a;  // Solid, thin underline
+$h2-border-light: 1px solid #78350f;
+$h2-margin-bottom: 0.3rem;  // Tighter spacing
+$h2-padding-bottom: 0.3rem;
+
+$h3-font-size:   1.1rem;
+$h3-font-weight: 700;  // Bold for distinction
+$h3-color-dark:  #f5f5e6;  // Cream on dark backgrounds
+$h3-color-light: #2d2d2d;  // Dark grey on light backgrounds
+$h3-border-dark: 1px dashed #666;  // Dashed underline (typewriter aesthetic)
+$h3-border-light: 1px dashed #999;
+$h3-margin-bottom: 0.3rem;  // Tighter spacing
+$h3-padding-bottom: 0.2rem;
+
+$p-font-size:    1rem;
+$p-font-weight:  400;
+
+// Definition Lists (dl, dt, dd)
+$dt-font-family:  Consolas, monospace;  // Match h3 technical aesthetic
+$dt-font-weight:  700;
+$dt-color-dark:   #bfa16a;  // Brown accent
+$dt-color-light:  #78350f;
+$dt-bg-dark:      rgba(191, 161, 106, 0.1);  // Subtle background tint
+$dt-bg-light:     rgba(120, 53, 15, 0.1);
+$dt-padding:      0.4rem 0.6rem;
+$dt-margin-top:   1rem;
+$dl-gap-vertical: 1rem;  // Normal vertical spacing between rows
+$dl-gap-horizontal: 0.5rem;  // Tighter horizontal gap between columns
+$dl-border:       1px solid #333;  // Divider lines (dark mode)
+$dl-border-light: 1px solid #ddd;  // Divider lines (light mode)
+
+$dd-font-size:    1rem;
+$dd-margin-left:  2rem;  // Indentation for definition data
+$dd-margin-bottom: 0.5rem;
+$dd-bg-dark:      rgba(191, 161, 106, 0.05);  // Very subtle, different shade from dt
+$dd-bg-light:     rgba(120, 53, 15, 0.05);
+$dd-padding:      0.4rem 0.6rem;
+
+// Line Height
+$line-height-heading: 1.3;
+$line-height-body:    1.6;
+
 // Typography
 // $font-family-sans-serif: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 // $font-family-monospace:  "Consolas", "Courier New", monospace;

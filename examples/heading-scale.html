@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Identity Heading Scale Sample</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      background: #181818;
+      color: #c7c7b6;
+      padding: 2rem;
+      line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    h1 {
+      font-size: 2rem;
+      font-weight: 400;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #4fc3f7;
+      margin-bottom: 2rem;
+      letter-spacing: 0.02em;
+    }
+    
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      font-family: Consolas, monospace;
+      color: #bfa16a;
+      margin-top: 2rem;
+      margin-bottom: 0.3rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid #bfa16a;
+    }
+    
+    h2::before {
+      content: ">> ";
+      margin-right: 0.5rem;
+      opacity: 0.7;
+    }
+    
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      font-family: Consolas, monospace;
+      color: #f5f5e6;
+      margin-top: 1.5rem;
+      margin-bottom: 0.3rem;
+      padding-bottom: 0.2rem;
+      border-bottom: 1px dashed #666;
+    }
+    
+    h3::before {
+      content: "> ";
+      margin-right: 0.3rem;
+      opacity: 0.7;
+    }
+
+    dl {
+      margin-bottom: 1rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1rem 0.5rem;
+      align-items: stretch;
+    }
+
+    dt {
+      font-family: Consolas, monospace;
+      font-weight: 700;
+      color: #bfa16a;
+      background-color: rgba(191, 161, 106, 0.1);
+      padding: 0.4rem 0.6rem;
+      margin: 0;
+      border-radius: 0.3rem;
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+    }
+
+    dd {
+      font-size: 1rem;
+      margin: 0;
+      color: #c7c7b6;
+      background-color: rgba(191, 161, 106, 0.05);
+      padding: 0.4rem 0.6rem;
+      border-radius: 0.3rem;
+      display: flex;
+      align-items: center;
+    }
+
+    dd ul {
+      margin: 0;
+      padding: 0 0 0 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    dd li {
+      margin: 0;
+    }
+    
+    p {
+      margin: 1rem 0;
+      font-size: 1rem;
+    }
+    
+    ul {
+      margin: 1rem 0 1rem 2rem;
+    }
+    
+    li {
+      margin: 0.5rem 0;
+      font-size: 1rem;
+    }
+    
+    .demo {
+      background: #232323;
+      border: 1px solid #333;
+      border-radius: 0.5rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    
+    .comparison {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    
+    .comparison-item {
+      background: #232323;
+      border: 1px solid #333;
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+    }
+    
+    .comparison-item h2,
+    .comparison-item h3 {
+      border-bottom-style: solid;
+    }
+    
+    .label {
+      color: #bfa16a;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Typewriter Heritage Typography</h1>
+    
+    <div class="demo">
+      <p>This page demonstrates the tight heading hierarchy with typewriter aesthetic. Single H1 for page title, then H2/H3 for sections with manual-style underlines.</p>
+    </div>
+    
+    <h2>Introduction</h2>
+    <p>This design embraces the spirit of typewriter documentation—clean, structured, intentional. The double underline on H2 evokes manually typed equal signs, while the dashed line on H3 mimics hyphens struck by a typewriter.</p>
+    
+    <h3>Why This Approach</h3>
+    <p>Your documentation sites benefit from strict hierarchy. A single page title (H1) in modern sans-serif provides a clean entry point. Section headers (H2/H3) in Consolas with manual-style underlines create personality and guide readers through your narrative structure.</p>
+    
+    <h2>Document Structure</h2>
+    <p>Keep your documents simple and readable:</p>
+    
+    <h3>Best Practices</h3>
+    <ul>
+      <li>One H1 per page (your main title)</li>
+      <li>Multiple H2s for major sections</li>
+      <li>H3s for subsections (bold, monospaced, dashed underline)</li>
+      <li>Regular paragraph text for body</li>
+      <li>Lists at the same size as body text</li>
+    </ul>
+    
+    <h3>Typography Stack</h3>
+    <ul>
+      <li><strong>Body:</strong> System sans-serif (clean, modern, readable)</li>
+      <li><strong>H1:</strong> System sans-serif, 2rem, normal weight, bright blue</li>
+      <li><strong>H2:</strong> Consolas, 1.3rem, bold, with double underline</li>
+      <li><strong>H3:</strong> Consolas, 1.1rem, bold, with dashed underline</li>
+    </ul>
+    
+    <h2>Color Integration</h2>
+    <p>Headers use your established color palette:</p>
+    
+    <h3>H1 Title</h3>
+    <p>Bright blue (#4fc3f7) creates modern contrast and visual focus. Normal weight keeps it accessible and contemporary, not bold or heavy.</p>
+    
+    <h3>H2 Sections</h3>
+    <p>Brown accent color (#bfa16a) with double underline. The double line is a visual nod to typewriter aesthetics—imagine someone striking the equal key repeatedly to create a divider.</p>
+    
+    <h3>H3 Subsections</h3>
+    <p>Cream text (#f5f5e6) with subtle dashed underline. Less prominent than H2 but still structured. The dashed line suggests manual hyphenation—a reader's note or emphasis.</p>
+    
+    <h2>Visual Examples</h2>
+    
+    <div class="comparison">
+      <div class="comparison-item">
+        <span class="label">Light Theme (Future)</span>
+        <h1 style="color: #007acc; font-family: Georgia, serif;">Page Title</h1>
+        <h2 style="color: #78350f; font-family: Georgia, serif; border-bottom-style: double; border-bottom-color: #78350f;">Section Header</h2>
+        <h3 style="color: #2d2d2d; font-family: Georgia, serif; border-bottom-color: #999;">Subsection</h3>
+        <p style="color: #444;">Body text appears in a warm serif for editorial appeal paired with clean sans-serif typography.</p>
+      </div>
+      
+      <div class="comparison-item">
+        <span class="label">Dark Theme (Current)</span>
+        <h1>Page Title</h1>
+        <h2>Section Header</h2>
+        <h3>Subsection</h3>
+        <p>Body text in system sans-serif for maximum readability. Headers in Consolas with typewriter-inspired underlines.</p>
+      </div>
+    </div>
+    
+    <h2>Implementation Notes</h2>
+    
+    <h3>CSS for H2</h3>
+    <p>The double underline uses CSS <code>border-bottom: 2px double</code>. This creates the typewriter equals-sign effect naturally, without needing pseudo-elements or content tricks.</p>
+    
+    <h3>CSS for H3</h3>
+    <p>The dashed underline uses CSS <code>border-bottom: 1px dashed</code>. Subtle but distinctive, giving visual hierarchy while staying tied to typewriter aesthetics.</p>
+    
+    <h2>Ready for SCSS</h2>
+    <p>All of these values are ready to be codified as SCSS variables and mixins for consistent application across your design system.</p>
+
+    <h2>Definition Lists</h2>
+    <p>Definition lists (<code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code>) are styled to complement your documentation aesthetic:</p>
+    
+    <h3>Single Definition Per Term</h3>
+    <dl>
+      <dt>Definition Term</dt>
+      <dd>Monospaced, bold, with subtle brown background. Terms stand out as keys in key-value pairs.</dd>
+      
+      <dt>Another Key</dt>
+      <dd>The definition data is regular body text, indented for visual hierarchy. Use for glossaries, API docs, or structured data.</dd>
+      
+      <dt>Technical Notation</dt>
+      <dd>Definition terms use Consolas monospace, matching your H2/H3 aesthetic for a cohesive technical feel.</dd>
+    </dl>
+
+    <h3>Multiple Values (Use Lists Instead)</h3>
+    <p>For multiple items like attendees, use an unordered list instead of multiple <code>&lt;dd&gt;</code> elements:</p>
+    
+    <dl>
+      <dt>Web Server</dt>
+      <dd>iis.example.com</dd>
+      
+      <dt>DB Server</dt>
+      <dd>db.example.com</dd>
+      
+      <dt>Attendees</dt>
+      <dd>
+        <ul>
+          <li>@alice</li>
+          <li>@bob</li>
+          <li>@charlie</li>
+        </ul>
+      </dd>
+    </dl>
+
+    <h3>When to Use Definition Lists</h3>
+    <ul>
+      <li>Glossaries and terminology</li>
+      <li>API parameter documentation</li>
+      <li>Key-value pairs and structured data</li>
+      <li>FAQ pages</li>
+      <li>Metadata and attributes</li>
+    </ul>
+  </div>
+</body>
+</html>
